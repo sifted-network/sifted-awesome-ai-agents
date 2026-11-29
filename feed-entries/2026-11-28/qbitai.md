@@ -2,12 +2,12 @@
 title: "qbitai - 2026-11-28"
 date: "2026-11-28"
 source: "qbitai"
-count: 7
+count: 6
 ---
 
 # qbitai - 2026-11-28
 
-7 items collected.
+6 items collected.
 
 ---
 
@@ -80,17 +80,5 @@ count: 7
 为了证明黎曼猜想，他已经准备了十几年
 
 📖 [Read original article](https://www.qbitai.com/2026/11/513463.html)
-
----
-
-## 7. 亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛
-
-**Author:** henry  
-**Published:** 11/28/2026, 5:54:46 AM  
-**Categories:** 资讯, Claude  
-
-这种大模型现做的即时交互工具，能不能来一波知识付费？
-
-📖 [Read original article](https://www.qbitai.com/2026/11/513428.html)
 
 ---
