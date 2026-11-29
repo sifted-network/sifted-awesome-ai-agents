@@ -2,12 +2,12 @@
 title: "qbitai - 2026-11-28"
 date: "2026-11-28"
 source: "qbitai"
-count: 6
+count: 2
 ---
 
 # qbitai - 2026-11-28
 
-6 items collected.
+2 items collected.
 
 ---
 
@@ -32,53 +32,5 @@ count: 6
 这两天转投Gemini的有福了！
 
 📖 [Read original article](https://www.qbitai.com/2026/11/513555.html)
-
----
-
-## 3. 刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开
-
-**Author:** henry  
-**Published:** 11/28/2026, 2:12:50 PM  
-**Categories:** 资讯, 中国电信, 华为  
-
-国产芯片训千亿大模型，终于有人把施工图纸摊开了
-
-📖 [Read original article](https://www.qbitai.com/2026/11/513535.html)
-
----
-
-## 4. xAI联创张国栋戴自航创业，90天搓出互联网时光机
-
-**Author:** 听雨  
-**Published:** 11/28/2026, 12:53:02 PM  
-**Categories:** 资讯, AI  
-
-这还只是热身
-
-📖 [Read original article](https://www.qbitai.com/2026/11/513507.html)
-
----
-
-## 5. 最新：黎曼猜想证明通过独立验证！
-
-**Author:** 听雨  
-**Published:** 11/28/2026, 12:42:37 PM  
-**Categories:** 资讯, AI  
-
-六种检查全通过
-
-📖 [Read original article](https://www.qbitai.com/2026/11/513484.html)
-
----
-
-## 6. 用Claude证明黎曼猜想的90后数学家，收到了致命威胁
-
-**Author:** 听雨  
-**Published:** 11/28/2026, 12:25:48 PM  
-**Categories:** 资讯, AI  
-
-为了证明黎曼猜想，他已经准备了十几年
-
-📖 [Read original article](https://www.qbitai.com/2026/11/513463.html)
 
 ---
