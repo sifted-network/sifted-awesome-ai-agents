@@ -2,12 +2,12 @@
 title: "qbitai - 2026-11-29"
 date: "2026-11-29"
 source: "qbitai"
-count: 8
+count: 7
 ---
 
 # qbitai - 2026-11-29
 
-8 items collected.
+7 items collected.
 
 ---
 
@@ -92,17 +92,5 @@ count: 8
 怕是要被Claude给搅黄了
 
 📖 [Read original article](https://www.qbitai.com/2026/11/513627.html)
-
----
-
-## 8. 刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错
-
-**Author:** Jay  
-**Published:** 11/29/2026, 3:30:12 AM  
-**Categories:** 资讯, Anthropic  
-
-马斯克：亟需反内鬼机制
-
-📖 [Read original article](https://www.qbitai.com/2026/11/513611.html)
 
 ---
