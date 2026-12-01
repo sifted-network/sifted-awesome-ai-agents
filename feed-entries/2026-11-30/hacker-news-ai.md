@@ -2,191 +2,167 @@
 title: "Hacker News AI - 2026-11-30"
 date: "2026-11-30"
 source: "Hacker News AI"
-count: 15
+count: 13
 ---
 
 # Hacker News AI - 2026-11-30
 
-15 items collected.
+13 items collected.
 
 ---
 
-## 1. I Build Engines Before I Build AI Agents？
+## 1. AI Awards for Atari
 
-**Author:** kileo  
-**Published:** 11/30/2026, 6:37:34 AM  
+**Author:** tito  
+**Published:** 11/30/2026, 11:54:40 PM  
 **Categories:** -  
 
-Article URL: https://www.reddit.com/r/AI_Agents/comments/1y7oaqc/why_i_build_engines_before_i_build_ai_agents/ Comments URL: https://news.ycombinator.com/item?id=50696456 Points: 1 # Comments: 0
+Article URL: https://ai-awards-for-atari.github.io/2026/ Comments URL: https://news.ycombinator.com/item?id=50708585 Points: 1 # Comments: 2
 
-📖 [Read original article](https://www.reddit.com/r/AI_Agents/comments/1y7oaqc/why_i_build_engines_before_i_build_ai_agents/)
+📖 [Read original article](https://ai-awards-for-atari.github.io/2026/)
 
 ---
 
-## 2. Show HN: MinGent – A supply-chain-resistant AI agent for Windows
+## 2. AI, Crypto, and Quantum Computers. What Anthropic's announcement means for us.
 
-**Author:** zenpositive  
-**Published:** 11/30/2026, 5:55:21 AM  
+**Author:** EGreg  
+**Published:** 11/30/2026, 11:47:05 PM  
 **Categories:** -  
 
-I keep very few apps on my PC, and two of them, Notepad++ and HWMonitor, got hacked, so I uninstalled most of the rest. I still wanted an AI agent, and the ones I found pull in a lot of npm or pip packages. So I used AI to build one in plain C# with no dependencies. It compiles with csc.exe, which s...
+Article URL: https://community.safebots.ai/t/ai-crypto-and-quantum-computers/47 Comments URL: https://news.ycombinator.com/item?id=50708488 Points: 1 # Comments: 0
 
-📖 [Read original article](https://mingent.org/)
+📖 [Read original article](https://community.safebots.ai/t/ai-crypto-and-quantum-computers/47)
 
 ---
 
-## 3. Acorn – earn money running AI jobs on your Mac
+## 3. A magazine editor tries to defend AI writing
 
-**Author:** Austin_Conlon  
-**Published:** 11/30/2026, 5:48:00 AM  
+**Author:** dyadicspore  
+**Published:** 11/30/2026, 11:46:17 PM  
 **Categories:** -  
 
-Article URL: https://acorncompute.com/ Comments URL: https://news.ycombinator.com/item?id=50696159 Points: 2 # Comments: 0
+Article URL: https://chengela.substack.com/p/an-editor-tries-to-defend-ai-writing Comments URL: https://news.ycombinator.com/item?id=50708471 Points: 1 # Comments: 1
 
-📖 [Read original article](https://acorncompute.com/)
+📖 [Read original article](https://chengela.substack.com/p/an-editor-tries-to-defend-ai-writing)
 
 ---
 
-## 4. Winning Comma AI's PCB Golf Contest
+## 4. Michael Nielsen takes down his free AI textbook after 13 years
 
-**Author:** bschne  
-**Published:** 11/30/2026, 5:46:38 AM  
+**Author:** extasetoi12  
+**Published:** 11/30/2026, 11:46:16 PM  
 **Categories:** -  
 
-Article URL: https://anasmalas.com/7999/ Comments URL: https://news.ycombinator.com/item?id=50696150 Points: 2 # Comments: 0
+Article URL: https://maccus.fr/en/michael-nielsen-deep-learning-book/ Comments URL: https://news.ycombinator.com/item?id=50708470 Points: 1 # Comments: 0
 
-📖 [Read original article](https://anasmalas.com/7999/)
+📖 [Read original article](https://maccus.fr/en/michael-nielsen-deep-learning-book/)
 
 ---
 
-## 5. I built a open source firewall for AI agents because prompts aren't security
+## 5. A year of building a game with AI coding agents
 
-**Author:** Banchala  
-**Published:** 11/30/2026, 5:03:18 AM  
+**Author:** staticvar  
+**Published:** 11/30/2026, 11:43:18 PM  
 **Categories:** -  
 
-Article URL: https://quaspar.com/technologies/charavyuha Comments URL: https://news.ycombinator.com/item?id=50695919 Points: 3 # Comments: 0
+Article URL: https://rjcorwin.github.io/blog/a-year-of-coding-with-ai.html Comments URL: https://news.ycombinator.com/item?id=50708422 Points: 1 # Comments: 0
 
-📖 [Read original article](https://quaspar.com/technologies/charavyuha)
+📖 [Read original article](https://rjcorwin.github.io/blog/a-year-of-coding-with-ai.html)
 
 ---
 
-## 6. TypeFlow – Your AI-Powered Keyboard and Writing Assistant
+## 6. Deterministic tools with probabilistic interfaces are the future of AI
 
-**Author:** cheatcodeforgta  
-**Published:** 11/30/2026, 4:59:43 AM  
+**Author:** modernorange  
+**Published:** 11/30/2026, 11:32:49 PM  
 **Categories:** -  
 
-Article URL: https://apps.apple.com/in/app/typeflow-ai-keyboard-writer/id6478379763 Comments URL: https://news.ycombinator.com/item?id=50695902 Points: 3 # Comments: 1
+Article URL: https://weidev.nl/blog/deterministic-tools-with-probabilistic-interfaces Comments URL: https://news.ycombinator.com/item?id=50708298 Points: 1 # Comments: 0
 
-📖 [Read original article](https://apps.apple.com/in/app/typeflow-ai-keyboard-writer/id6478379763)
+📖 [Read original article](https://weidev.nl/blog/deterministic-tools-with-probabilistic-interfaces)
 
 ---
 
-## 7. Ask HN: What does the future of AI look like?
+## 7. (Probably) SOTA AI image detector open weights model
 
-**Author:** The-Ergster  
-**Published:** 11/30/2026, 4:08:09 AM  
+**Author:** mesmertech  
+**Published:** 11/30/2026, 11:20:56 PM  
 **Categories:** -  
 
-tl;dr Will AI destroy the job market, destroy humanity, or destroy the economy (The bubble pops).With all the "doom hype" and constant looming threat that LLMs appear to pose, I'm wondering what you guys think? I consider myself pretty well versed in programming and AI (though not nearly as well as ...
+Article URL: https://huggingface.co/mesmertech/mesmer-ai-image-detector Comments URL: https://news.ycombinator.com/item?id=50708141 Points: 1 # Comments: 1
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50695640)
+📖 [Read original article](https://huggingface.co/mesmertech/mesmer-ai-image-detector)
 
 ---
 
-## 8. Ask HN: Is AI making you gain weight?
+## 8. February's Steam Next Fest is canceled as Valve is swamped by AI slop
 
-**Author:** daxfohl  
-**Published:** 11/30/2026, 3:59:57 AM  
+**Author:** vinyl7  
+**Published:** 11/30/2026, 11:15:18 PM  
 **Categories:** -  
 
-I've put on about 35 lbs since the beginning of the year. I oscillate a bit anyway so can't definitively say it's a result of AI, but.1: ever since it's been able to code and do math better than I ever could, I feel less ambition to work on improving or even maintaining my own abilities, and that se...
+Article URL: https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/ Comments URL: https://news.ycombinator.com/item?id=50708067 Points: 9 # Comments: 5
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50695592)
+📖 [Read original article](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/)
 
 ---
 
-## 9. Ask HN: I can't come to a conclusion about AI. What should I do?
+## 9. Show HN: AI yahoo finance built with Neon in 2 hours
 
-**Author:** MS27  
-**Published:** 11/30/2026, 3:47:59 AM  
+**Author:** rwaliany  
+**Published:** 11/30/2026, 11:14:03 PM  
 **Categories:** -  
 
-I mostly dislike and criticize using generated AI in art and creative things, but programming is not always things like web front-end and game development. It can be mathematical and problem solvational. So recently Gen AI in many cases is doing a decent job and most people are using it.Still, I wan...
+AI-generated finance portal with no human editorial bias to answer the question what endures after AI. Comments URL: https://news.ycombinator.com/item?id=50708048 Points: 2 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50695529)
+📖 [Read original article](https://www.moatdaily.com/)
 
 ---
 
-## 10. AI and the Burden of Thinking
+## 10. Show HN: Hire Your McK – I left McKinsey and built an AI version of myself
 
-**Author:** colinprince  
-**Published:** 11/30/2026, 3:31:09 AM  
+**Author:** brianlee0113  
+**Published:** 11/30/2026, 11:11:17 PM  
 **Categories:** -  
 
-Article URL: https://journal.nyphilosophy.org/p/ai-and-the-burden-of-thinking Comments URL: https://news.ycombinator.com/item?id=50695431 Points: 2 # Comments: 0
+Article URL: https://github.com/brianlee0113/hire-your-mck Comments URL: https://news.ycombinator.com/item?id=50708012 Points: 3 # Comments: 1
 
-📖 [Read original article](https://journal.nyphilosophy.org/p/ai-and-the-burden-of-thinking)
+📖 [Read original article](https://github.com/brianlee0113/hire-your-mck)
 
 ---
 
-## 11. Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots
+## 11. Amazon Launches AI-Native Docs, Sheets, Slides to Challenge Microsoft and Google
 
-**Author:** vikrantrathore  
-**Published:** 11/30/2026, 3:26:08 AM  
+**Author:** mgh2  
+**Published:** 11/30/2026, 11:00:04 PM  
 **Categories:** -  
 
-Hi Everyone,I have been using haproxy for my work, but then to implement Web Application Firewall and also to protect from AI bot attacks its bit harder to do with plugins. So initially I built sibuna as an experiment to learn zig (later moved to rust due to the way community treated my work and int...
+Article URL: https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/ Comments URL: https://news.ycombinator.com/item?id=50707897 Points: 1 # Comments: 1
 
-📖 [Read original article](https://github.com/insanai/sibuna)
+📖 [Read original article](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)
 
 ---
 
-## 12. Show HN: InkFolio – Handwritten notes app with AI for iPad and iPhone
+## 12. Why Simon Willison isn't scared of an AI takeover [video]
 
-**Author:** rahul_cloudhike  
-**Published:** 11/30/2026, 2:38:45 AM  
+**Author:** duck  
+**Published:** 11/30/2026, 10:57:36 PM  
 **Categories:** -  
 
-Article URL: https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573 Comments URL: https://news.ycombinator.com/item?id=50695103 Points: 2 # Comments: 1
+Article URL: https://www.youtube.com/watch?v=izuAcwXLDso Comments URL: https://news.ycombinator.com/item?id=50707855 Points: 1 # Comments: 0
 
-📖 [Read original article](https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573)
+📖 [Read original article](https://www.youtube.com/watch?v=izuAcwXLDso)
 
 ---
 
-## 13. We Built an AI Coworker at YC That You Can Use for Free [video]
+## 13. Hanare – AI memory with no LLM on the server (90.8% on LoCoMo)
 
-**Author:** pss314  
-**Published:** 11/30/2026, 1:32:17 AM  
+**Author:** hanare_ai  
+**Published:** 11/30/2026, 10:49:36 PM  
 **Categories:** -  
 
-Article URL: https://www.youtube.com/watch?v=2e0fJekCBxk Comments URL: https://news.ycombinator.com/item?id=50694582 Points: 2 # Comments: 1
+Article URL: https://hanare.ai/ Comments URL: https://news.ycombinator.com/item?id=50707775 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.youtube.com/watch?v=2e0fJekCBxk)
-
----
-
-## 14. Eve's Revenge: What If AI Breaks RSA?
-
-**Author:** niyikiza  
-**Published:** 11/30/2026, 12:23:09 AM  
-**Categories:** -  
-
-Article URL: https://niyikiza.com/posts/eves-revenge/ Comments URL: https://news.ycombinator.com/item?id=50694072 Points: 18 # Comments: 5
-
-📖 [Read original article](https://niyikiza.com/posts/eves-revenge/)
-
----
-
-## 15. Tim Bray: Can AI Be Made Ethical?
-
-**Author:** BoomerOK  
-**Published:** 11/30/2026, 12:11:34 AM  
-**Categories:** -  
-
-Article URL: https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical Comments URL: https://news.ycombinator.com/item?id=50693970 Points: 18 # Comments: 3
-
-📖 [Read original article](https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical)
+📖 [Read original article](https://hanare.ai/)
 
 ---
