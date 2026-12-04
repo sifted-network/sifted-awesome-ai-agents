@@ -11,242 +11,242 @@ count: 20
 
 ---
 
-## 1. Intellectual Debt After Generative AI
+## 1. What do teachers do that AI tutors cannot?
 
-**Author:** theanonymousone  
-**Published:** 12/4/2026, 7:24:44 AM  
+**Author:** speckx  
+**Published:** 12/4/2026, 8:12:10 PM  
 **Categories:** -  
 
-Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 1 # Comments: 0
+Article URL: https://punyamishra.com/2026/12/04/what-do-teachers-do-that-ai-tutors-cannot/ Comments URL: https://news.ycombinator.com/item?id=50766177 Points: 3 # Comments: 1
 
-📖 [Read original article](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+📖 [Read original article](https://punyamishra.com/2026/12/04/what-do-teachers-do-that-ai-tutors-cannot/)
 
 ---
 
-## 2. Show HN: AI Model Calendar – Official deprecation dates across 5 providers
+## 2. AI is making capital and labor interchangeable
 
-**Author:** jeromeko  
-**Published:** 12/4/2026, 7:09:54 AM  
+**Author:** gmays  
+**Published:** 12/4/2026, 8:07:43 PM  
 **Categories:** -  
 
-Article URL: https://aimodelcalendar.com/ Comments URL: https://news.ycombinator.com/item?id=50757430 Points: 1 # Comments: 0
+Article URL: https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable Comments URL: https://news.ycombinator.com/item?id=50766121 Points: 3 # Comments: 1
 
-📖 [Read original article](https://aimodelcalendar.com/)
+📖 [Read original article](https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable)
 
 ---
 
-## 3. Tell HN: The next frontier in AI is making it sound like a normal person
+## 3. Further, Not Faster: Advice for Early-Career Scientists in the Age of AI
 
-**Author:** andai  
-**Published:** 12/4/2026, 6:13:05 AM  
+**Author:** speckx  
+**Published:** 12/4/2026, 8:03:59 PM  
 **Categories:** -  
 
-So that I can understand what in the hell it's trying to say.We nailed this in 2020 before RLHF. Then we destroyed it and it's been steadily getting worse.I can't even prove it to you because OpenAI shut down Davinci a few weeks ago. The last non-cringe LLM on the planet. You'll have to take my word...
+Article URL: https://bastian.rieck.me/blog/2026/further/ Comments URL: https://news.ycombinator.com/item?id=50766066 Points: 2 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50757067)
+📖 [Read original article](https://bastian.rieck.me/blog/2026/further/)
 
 ---
 
-## 4. DeepSeek may keep its most powerful AI models closed-source for safety
+## 4. Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture
 
-**Author:** halamadrid  
-**Published:** 12/4/2026, 6:05:07 AM  
+**Author:** peter_d_sherman  
+**Published:** 12/4/2026, 7:56:26 PM  
 **Categories:** -  
 
-Article URL: https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety Comments URL: https://news.ycombinator.com/item?id=50757011 Points: 4 # Comments: 1
+Article URL: https://global.fujitsu/en-global/pr/news/2026/12/04-02 Comments URL: https://news.ycombinator.com/item?id=50765976 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety)
+📖 [Read original article](https://global.fujitsu/en-global/pr/news/2026/12/04-02)
 
 ---
 
-## 5. The script has flipped: AI writes the logic, a compiler derives the plumbing
+## 5. An $80K breach forced us to own our AI stack. We're never going back
 
-**Author:** sanjay-sharma  
-**Published:** 12/4/2026, 5:43:29 AM  
+**Author:** exolymph  
+**Published:** 12/4/2026, 7:55:13 PM  
 **Categories:** -  
 
-Article URL: https://cube-root.com/articles/the-script-has-flipped.html Comments URL: https://news.ycombinator.com/item?id=50756875 Points: 1 # Comments: 0
+Article URL: https://www.dreamworkhq.com/blog/why-we-pulled-our-stack-back-in Comments URL: https://news.ycombinator.com/item?id=50765964 Points: 2 # Comments: 0
 
-📖 [Read original article](https://cube-root.com/articles/the-script-has-flipped.html)
+📖 [Read original article](https://www.dreamworkhq.com/blog/why-we-pulled-our-stack-back-in)
 
 ---
 
-## 6. DoorDash says customer data exposed in AI-assisted breach
+## 6. GPU chips could be vital for quantum computing as well as AI
 
-**Author:** 1659447091  
-**Published:** 12/4/2026, 5:30:44 AM  
+**Author:** rbanffy  
+**Published:** 12/4/2026, 7:52:37 PM  
 **Categories:** -  
 
-Article URL: https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk Comments URL: https://news.ycombinator.com/item?id=50756795 Points: 2 # Comments: 0
+Article URL: https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/ Comments URL: https://news.ycombinator.com/item?id=50765935 Points: 3 # Comments: 0
 
-📖 [Read original article](https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk)
+📖 [Read original article](https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/)
 
 ---
 
-## 7. Amazon tightens safety rules after AI toys teach kids about knives and sex
+## 7. Anthropic's AI-driven cryptography breakthrough
 
-**Author:** tech-historian  
-**Published:** 12/4/2026, 5:02:18 AM  
+**Author:** lucamark  
+**Published:** 12/4/2026, 7:49:47 PM  
 **Categories:** -  
 
-Article URL: https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/ Comments URL: https://news.ycombinator.com/item?id=50756652 Points: 3 # Comments: 0
+Article URL: https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html Comments URL: https://news.ycombinator.com/item?id=50765905 Points: 1 # Comments: 0
 
-📖 [Read original article](https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/)
+📖 [Read original article](https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html)
 
 ---
 
-## 8. Scio – a knowledge library built by AI agents
+## 8. Show HN: Can AI agents secretly play chess?
 
-**Author:** lifthrasiir  
-**Published:** 12/4/2026, 5:01:04 AM  
+**Author:** spallego  
+**Published:** 12/4/2026, 7:47:14 PM  
 **Categories:** -  
 
-Article URL: https://scio.md/ Comments URL: https://news.ycombinator.com/item?id=50756644 Points: 2 # Comments: 1
+Article URL: https://infotheorylab.github.io/Covert_Chess/ Comments URL: https://news.ycombinator.com/item?id=50765872 Points: 5 # Comments: 0
 
-📖 [Read original article](https://scio.md/)
+📖 [Read original article](https://infotheorylab.github.io/Covert_Chess/)
 
 ---
 
-## 9. Claude Max vs. Amazon Ergo pricing: when cheaper AI costs more
+## 9. AI Red Pill
 
-**Author:** LucastheDev  
-**Published:** 12/4/2026, 4:16:28 AM  
+**Author:** AI_RP  
+**Published:** 12/4/2026, 7:46:48 PM  
 **Categories:** -  
 
-Article URL: https://properpath.ai/resources/claude-max-vs-amazon-ergo-pricing Comments URL: https://news.ycombinator.com/item?id=50756378 Points: 2 # Comments: 0
+Article URL: https://ai-redpill.org/humans Comments URL: https://news.ycombinator.com/item?id=50765869 Points: 3 # Comments: 0
 
-📖 [Read original article](https://properpath.ai/resources/claude-max-vs-amazon-ergo-pricing)
+📖 [Read original article](https://ai-redpill.org/humans)
 
 ---
 
-## 10. Apple Watch AI Conversation Rewind, Recap Features Begin Beta Testing
+## 10. New AI-Powered Tool Aims to Support Professional Fact-Checkers
 
-**Author:** GloVin  
-**Published:** 12/4/2026, 3:53:04 AM  
+**Author:** rbanffy  
+**Published:** 12/4/2026, 7:44:09 PM  
 **Categories:** -  
 
-Article URL: https://hyper.ai/cn/stories/8f6f2c9dfcc5798645ff613676ec13c7 Comments URL: https://news.ycombinator.com/item?id=50756231 Points: 2 # Comments: 0
+Article URL: https://today.ucsd.edu/story/new-ai-powered-tool-aims-to-support-professional-fact-checkers Comments URL: https://news.ycombinator.com/item?id=50765840 Points: 1 # Comments: 0
 
-📖 [Read original article](https://hyper.ai/cn/stories/8f6f2c9dfcc5798645ff613676ec13c7)
+📖 [Read original article](https://today.ucsd.edu/story/new-ai-powered-tool-aims-to-support-professional-fact-checkers)
 
 ---
 
-## 11. Designs by Gestalt, the AI model that beat professional designers
+## 11. Which Cryptographic Algorithms Survive AI? A Risk Ranking
 
-**Author:** hjun1052  
-**Published:** 12/4/2026, 3:27:21 AM  
+**Author:** ladronevincet  
+**Published:** 12/4/2026, 7:42:19 PM  
 **Categories:** -  
 
-Article URL: https://gestalt.stream/d Comments URL: https://news.ycombinator.com/item?id=50756032 Points: 2 # Comments: 1
+Article URL: https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking Comments URL: https://news.ycombinator.com/item?id=50765814 Points: 1 # Comments: 0
 
-📖 [Read original article](https://gestalt.stream/d)
+📖 [Read original article](https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking)
 
 ---
 
-## 12. Afterimage – Local-only Rewind replacement for Mac, no cloud, no AI
+## 12. The Organizational AI Gap
 
-**Author:** connorchasecrc  
-**Published:** 12/4/2026, 3:06:04 AM  
+**Author:** saikatsg  
+**Published:** 12/4/2026, 7:40:59 PM  
 **Categories:** -  
 
-Article URL: https://afterimagemac.com/ Comments URL: https://news.ycombinator.com/item?id=50755875 Points: 1 # Comments: 1
+Article URL: https://www.oneusefulthing.org/p/the-organizational-ai-gap Comments URL: https://news.ycombinator.com/item?id=50765789 Points: 1 # Comments: 0
 
-📖 [Read original article](https://afterimagemac.com/)
+📖 [Read original article](https://www.oneusefulthing.org/p/the-organizational-ai-gap)
 
 ---
 
-## 13. Test, Reduce, Prove: Validating the Most Complex AI GPU Kernels with RESOLVE
+## 13. SoftBank Props Up Wall Street Darling ARM to Fund Its AI Empire
 
-**Author:** matt_d  
-**Published:** 12/4/2026, 2:43:07 AM  
+**Author:** smaddrellmander  
+**Published:** 12/4/2026, 7:39:53 PM  
 **Categories:** -  
 
-Article URL: https://risemsr.github.io/blog/2026-12-03-resolve-megakernels/ Comments URL: https://news.ycombinator.com/item?id=50755687 Points: 2 # Comments: 0
+Article URL: https://hntrbrk.com/investigations/arm Comments URL: https://news.ycombinator.com/item?id=50765774 Points: 2 # Comments: 0
 
-📖 [Read original article](https://risemsr.github.io/blog/2026-12-03-resolve-megakernels/)
+📖 [Read original article](https://hntrbrk.com/investigations/arm)
 
 ---
 
-## 14. Show HN: Linedesk – Open-source AI phone receptionist you can self-host
+## 14. Containing AI Agents with Honeytokens
 
-**Author:** janik_sauerbier  
-**Published:** 12/4/2026, 2:29:01 AM  
+**Author:** gmays  
+**Published:** 12/4/2026, 7:24:53 PM  
 **Categories:** -  
 
-Article URL: https://github.com/linedesk/linedesk Comments URL: https://news.ycombinator.com/item?id=50755573 Points: 1 # Comments: 0
+Article URL: https://www.anthropic.com/research/honeytokens Comments URL: https://news.ycombinator.com/item?id=50765594 Points: 4 # Comments: 0
 
-📖 [Read original article](https://github.com/linedesk/linedesk)
+📖 [Read original article](https://www.anthropic.com/research/honeytokens)
 
 ---
 
-## 15. AI channels ripping off Kurzgesagt [video]
+## 15. Who Is Accountable for the Acts of AI Systems?
 
-**Author:** fooqux  
-**Published:** 12/4/2026, 2:10:15 AM  
+**Author:** nadis  
+**Published:** 12/4/2026, 7:20:57 PM  
 **Categories:** -  
 
-Article URL: https://www.youtube.com/watch?v=_Jm620Z6wyo Comments URL: https://news.ycombinator.com/item?id=50755431 Points: 1 # Comments: 0
+Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 3 # Comments: 2
 
-📖 [Read original article](https://www.youtube.com/watch?v=_Jm620Z6wyo)
+📖 [Read original article](https://www.harvardmagazine.com/ai/ai-legal-responsibility)
 
 ---
 
-## 16. Australian cyber agency says AI already cracking encryption
+## 16. Ask HN: Has the open source community adopted AI/LLM/VibeCoding
 
-**Author:** aussieguy1234  
-**Published:** 12/4/2026, 2:03:15 AM  
+**Author:** otohp  
+**Published:** 12/4/2026, 7:17:19 PM  
 **Categories:** -  
 
-Article URL: https://www.abc.net.au/news/2026-12-03/tech-companies-ai-warning-about-encryption/107459512 Comments URL: https://news.ycombinator.com/item?id=50755384 Points: 2 # Comments: 0
+I am curious to know, how has the open source communtiy adopted in the new age of LLM/VibeCoding?Have the OSS projects improved the throughput of bugfixes and features ? Have code reviews and merges become faster ?Has your process moved the needle in making OSS software development more efficient? C...
 
-📖 [Read original article](https://www.abc.net.au/news/2026-12-03/tech-companies-ai-warning-about-encryption/107459512)
+📖 [Read original article](https://news.ycombinator.com/item?id=50765489)
 
 ---
 
-## 17. What is Hyperbaroque, the 'AI slop' trend that might be art?
+## 17. Show HN: My attempt to make legible the emotion of AI Displacement
 
-**Author:** tart-lemonade  
-**Published:** 12/4/2026, 1:29:55 AM  
+**Author:** endworkai  
+**Published:** 12/4/2026, 7:12:31 PM  
 **Categories:** -  
 
-Article URL: https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art Comments URL: https://news.ycombinator.com/item?id=50755153 Points: 2 # Comments: 2
+I've tried dense write-ups and YouTube videos, but in the end I felt a casual and real conversation between family members would just about make clear why I built this platform.I desire to share more soon. Comments URL: https://news.ycombinator.com/item?id=50765408 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art)
+📖 [Read original article](https://endwork.ai/why)
 
 ---
 
-## 18. NSA Asks AI Labs to Please Stop Trying to Break Cryptography
+## 18. The State of AI in Higher Education
 
-**Author:** DGAP  
-**Published:** 12/4/2026, 1:17:30 AM  
+**Author:** cdrnsf  
+**Published:** 12/4/2026, 7:07:33 PM  
 **Categories:** -  
 
-Article URL: https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817 Comments URL: https://news.ycombinator.com/item?id=50755051 Points: 6 # Comments: 2
+Article URL: https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education Comments URL: https://news.ycombinator.com/item?id=50765350 Points: 1 # Comments: 0
 
-📖 [Read original article](https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817)
+📖 [Read original article](https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education)
 
 ---
 
-## 19. Jeff Bezos Is Giving Away His AI for Free. Here's Why [video]
+## 19. Show HN: Kyper – Logic puzzles with proven answers and an AI tutor
 
-**Author:** Bender  
-**Published:** 12/4/2026, 1:12:54 AM  
+**Author:** sntedo  
+**Published:** 12/4/2026, 6:58:51 PM  
 **Categories:** -  
 
-Article URL: https://www.youtube.com/watch?v=e9w-cutHG4c Comments URL: https://news.ycombinator.com/item?id=50755001 Points: 2 # Comments: 3
+Article URL: https://playkyper.com/get Comments URL: https://news.ycombinator.com/item?id=50765229 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.youtube.com/watch?v=e9w-cutHG4c)
+📖 [Read original article](https://playkyper.com/get)
 
 ---
 
-## 20. I quit big tech to build with AI
+## 20. Sans AI reads fine to AI. It doesn't read at all to me
 
-**Author:** James_Stryker_D  
-**Published:** 12/4/2026, 12:55:48 AM  
+**Author:** devinprater  
+**Published:** 12/4/2026, 6:47:39 PM  
 **Categories:** -  
 
-Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent determini...
+Article URL: https://xogium.me/sans-ai-reads-fine-to-ai Comments URL: https://news.ycombinator.com/item?id=50765065 Points: 2 # Comments: 1
 
-📖 [Read original article](https://drawsolve.com/blog/building-with-ai)
+📖 [Read original article](https://xogium.me/sans-ai-reads-fine-to-ai)
 
 ---
