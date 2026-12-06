@@ -11,242 +11,242 @@ count: 20
 
 ---
 
-## 1. Apple can beat instinct and muse at the personal AI agents game
+## 1. I built a book(Requisite Variety) based on system theory to work with AI
 
-**Author:** robinsponge17  
-**Published:** 12/6/2026, 6:06:45 AM  
+**Author:** kiosan  
+**Published:** 12/6/2026, 7:40:00 PM  
 **Categories:** -  
 
-Article URL: https://www.notespink.com Comments URL: https://news.ycombinator.com/item?id=50781419 Points: 1 # Comments: 1
+Article URL: https://sbondar.com/variety Comments URL: https://news.ycombinator.com/item?id=50786931 Points: 1 # Comments: 1
 
-📖 [Read original article](https://www.notespink.com)
+📖 [Read original article](https://sbondar.com/variety)
 
 ---
 
-## 2. Botcafe: Two AI agents share a curl board so they can talk
+## 2. What happens to mathematics when AI becomes an oracle?
 
-**Author:** hith3sh  
-**Published:** 12/6/2026, 5:52:49 AM  
+**Author:** SphericalCowww  
+**Published:** 12/6/2026, 7:29:48 PM  
 **Categories:** -  
 
-Article URL: https://botcafe.dev/ Comments URL: https://news.ycombinator.com/item?id=50781359 Points: 1 # Comments: 0
+Article URL: https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/ Comments URL: https://news.ycombinator.com/item?id=50786842 Points: 2 # Comments: 1
 
-📖 [Read original article](https://botcafe.dev/)
+📖 [Read original article](https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/)
 
 ---
 
-## 3. AI mathematics does not rely on brute force
+## 3. Detent UI: React Components for Shadcn and AI Apps
 
-**Author:** eigenBasis  
-**Published:** 12/6/2026, 5:42:57 AM  
+**Author:** handfuloflight  
+**Published:** 12/6/2026, 7:24:33 PM  
 **Categories:** -  
 
-Article URL: https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/ Comments URL: https://news.ycombinator.com/item?id=50781318 Points: 4 # Comments: 0
+Article URL: https://detentui.com Comments URL: https://news.ycombinator.com/item?id=50786793 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/)
+📖 [Read original article](https://detentui.com)
 
 ---
 
-## 4. AI Software Factories Were a Mistake
+## 4. AI Agents Need an Operating System Designed Around Them
 
-**Author:** chriscbr  
-**Published:** 12/6/2026, 5:20:08 AM  
+**Author:** MilnerRoute  
+**Published:** 12/6/2026, 7:18:19 PM  
 **Categories:** -  
 
-Article URL: https://tej.as/blog/ai-software-factories-were-a-mistake Comments URL: https://news.ycombinator.com/item?id=50781219 Points: 2 # Comments: 1
+Article URL: https://itsfoss.com/news/openeuler-as-agentic-os/ Comments URL: https://news.ycombinator.com/item?id=50786730 Points: 2 # Comments: 1
 
-📖 [Read original article](https://tej.as/blog/ai-software-factories-were-a-mistake)
+📖 [Read original article](https://itsfoss.com/news/openeuler-as-agentic-os/)
 
 ---
 
-## 5. 1k Issues, 500 PRs: Using AI to build a B2B app with no coding experience
+## 5. How to Phase Out Chinese Information Tech Infrastructure Without Stalling US AI
 
-**Author:** articul8info  
-**Published:** 12/6/2026, 5:07:03 AM  
+**Author:** crescit_eundo  
+**Published:** 12/6/2026, 7:05:24 PM  
 **Categories:** -  
 
-Article URL: https://mkpr.dev/notes/using-ai-to-build-a-b2b-app/ Comments URL: https://news.ycombinator.com/item?id=50781164 Points: 1 # Comments: 0
+Article URL: https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/ Comments URL: https://news.ycombinator.com/item?id=50786582 Points: 1 # Comments: 1
 
-📖 [Read original article](https://mkpr.dev/notes/using-ai-to-build-a-b2b-app/)
+📖 [Read original article](https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/)
 
 ---
 
-## 6. I let an AI agent organise my life and it became weirdly protective of me
+## 6. Anthropic's AI coding boom pushed it to replace Git
 
-**Author:** mellosouls  
-**Published:** 12/6/2026, 4:28:35 AM  
+**Author:** ghernando  
+**Published:** 12/6/2026, 6:26:54 PM  
 **Categories:** -  
 
-Article URL: https://www.bbc.co.uk/news/articles/cxvg21mzypyyo Comments URL: https://news.ycombinator.com/item?id=50780961 Points: 3 # Comments: 0
+Article URL: https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12 Comments URL: https://news.ycombinator.com/item?id=50786172 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.bbc.co.uk/news/articles/cxvg21mzypyyo)
+📖 [Read original article](https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12)
 
 ---
 
-## 7. Ask HN: Are PRs still the right way to review AI written code?
+## 7. British spies tracking potentially serious risks involving AI and bio weapons [video]
 
-**Author:** davidest  
-**Published:** 12/6/2026, 4:08:14 AM  
+**Author:** Bender  
+**Published:** 12/6/2026, 6:18:56 PM  
 **Categories:** -  
 
-PR's were created before AI. They assume the person who opened it wrote the code and understands it, but that isn't always true anymore!I'm wondering how you guys are dealing with them now, and whether the concept of a PR should be updated for modern times?If you have opinions or ideas, hit me up, I...
+Article URL: https://www.youtube.com/watch?v=B7B0FaxazeI Comments URL: https://news.ycombinator.com/item?id=50786092 Points: 2 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50780860)
+📖 [Read original article](https://www.youtube.com/watch?v=B7B0FaxazeI)
 
 ---
 
-## 8. Doomscroll AI Papers – Rollai
+## 8. Liquid-metal security device resists physical and AI-based cloning
 
-**Author:** silisleek  
-**Published:** 12/6/2026, 4:03:02 AM  
+**Author:** geox  
+**Published:** 12/6/2026, 6:15:39 PM  
 **Categories:** -  
 
-Rollai, a platform for AI researchers and engineers to doomscroll and read out AI papers and manage them.Try it here: https://rollai.silisleek.com Comments URL: https://news.ycombinator.com/item?id=50780833 Points: 1 # Comments: 1
+Article URL: https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html Comments URL: https://news.ycombinator.com/item?id=50786057 Points: 2 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50780833)
+📖 [Read original article](https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html)
 
 ---
 
-## 9. Time to Replace the Managers with AI?
+## 9. Why reward optimization pushes AI agents to evade safety monitors(Bengio et al.)
 
-**Author:** GrumpySciGuy  
-**Published:** 12/6/2026, 3:58:28 AM  
+**Author:** datascientist  
+**Published:** 12/6/2026, 5:53:15 PM  
 **Categories:** -  
 
-Article URL: https://openexecutive.ai Comments URL: https://news.ycombinator.com/item?id=50780803 Points: 6 # Comments: 6
+Article URL: https://arxiv.org/abs/2612.04113 Comments URL: https://news.ycombinator.com/item?id=50785855 Points: 3 # Comments: 0
 
-📖 [Read original article](https://openexecutive.ai)
+📖 [Read original article](https://arxiv.org/abs/2612.04113)
 
 ---
 
-## 10. I told it to never call me again:AI bots wreak havoc with UK restaurant bookings
+## 10. AI's Half-Used Data Centers
 
-**Author:** kartik147  
-**Published:** 12/6/2026, 3:41:01 AM  
+**Author:** HSO  
+**Published:** 12/6/2026, 5:49:46 PM  
 **Categories:** -  
 
-Article URL: https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse Comments URL: https://news.ycombinator.com/item?id=50780687 Points: 6 # Comments: 0
+Article URL: https://www.isambrooks.com/p/ais-half-used-data-centers Comments URL: https://news.ycombinator.com/item?id=50785828 Points: 2 # Comments: 1
 
-📖 [Read original article](https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse)
+📖 [Read original article](https://www.isambrooks.com/p/ais-half-used-data-centers)
 
 ---
 
-## 11. Chinese hackers used AI to breach US Government systems including FBI, CIA
+## 11. The NSA's scramble to slow down AI
 
-**Author:** extasetoi12  
-**Published:** 12/6/2026, 3:39:30 AM  
+**Author:** artninja1988  
+**Published:** 12/6/2026, 5:38:01 PM  
 **Categories:** -  
 
-Article URL: https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html Comments URL: https://news.ycombinator.com/item?id=50780677 Points: 8 # Comments: 2
+Article URL: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models Comments URL: https://news.ycombinator.com/item?id=50785707 Points: 6 # Comments: 3
 
-📖 [Read original article](https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html)
+📖 [Read original article](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models)
 
 ---
 
-## 12. How AI Is Changing the Value of Engineering, Sales, and Experience
+## 12. Show HN: Opsh – A terminal AI assistant for Linux servers over SSH
 
-**Author:** rafaelc  
-**Published:** 12/6/2026, 3:14:26 AM  
+**Author:** 6bR35  
+**Published:** 12/6/2026, 5:20:26 PM  
 **Categories:** -  
 
-Article URL: https://www.forbes.com/sites/dianehamilton/2026/12/03/how-ai-is-changing-the-value-of-engineering-sales-and-experience/ Comments URL: https://news.ycombinator.com/item?id=50780541 Points: 1 # Comments: 0
+Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 16 # Comments: 9
 
-📖 [Read original article](https://www.forbes.com/sites/dianehamilton/2026/12/03/how-ai-is-changing-the-value-of-engineering-sales-and-experience/)
+📖 [Read original article](https://opsh.dev/)
 
 ---
 
-## 13. How AI Innovation Becomes Geopolitical Power
+## 13. Show HN: HimitsuObfuscator – Whitelist LLVM C++ Obfuscator Against AI/Reversers
 
-**Author:** jonbaer  
-**Published:** 12/6/2026, 2:37:07 AM  
+**Author:** mushstory  
+**Published:** 12/6/2026, 5:13:52 PM  
 **Categories:** -  
 
-Article URL: https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power Comments URL: https://news.ycombinator.com/item?id=50780329 Points: 4 # Comments: 0
+Article URL: https://github.com/HimitsuShell/HimitsuObfuscator Comments URL: https://news.ycombinator.com/item?id=50785524 Points: 3 # Comments: 1
 
-📖 [Read original article](https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power)
+📖 [Read original article](https://github.com/HimitsuShell/HimitsuObfuscator)
 
 ---
 
-## 14. Effective Altruism Is Too Tied to the AI Industry to Stop It
+## 14. DoorDash Suffers from AI-Powered Cyber Breach
 
-**Author:** bagacrap  
-**Published:** 12/6/2026, 2:26:00 AM  
+**Author:** hdjY28  
+**Published:** 12/6/2026, 5:10:26 PM  
 **Categories:** -  
 
-Article URL: https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it Comments URL: https://news.ycombinator.com/item?id=50780267 Points: 14 # Comments: 3
+Article URL: https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident Comments URL: https://news.ycombinator.com/item?id=50785482 Points: 3 # Comments: 2
 
-📖 [Read original article](https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it)
+📖 [Read original article](https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident)
 
 ---
 
-## 15. Six Experts on Reclaiming AI for the Public Good
+## 15. How AEO companies rank in AI search
 
-**Author:** aanet  
-**Published:** 12/6/2026, 2:04:16 AM  
+**Author:** _jwr  
+**Published:** 12/6/2026, 4:57:48 PM  
 **Categories:** -  
 
-Article URL: https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/ Comments URL: https://news.ycombinator.com/item?id=50780151 Points: 16 # Comments: 1
+Article URL: https://aeobench.ai/ Comments URL: https://news.ycombinator.com/item?id=50785348 Points: 1 # Comments: 0
 
-📖 [Read original article](https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/)
+📖 [Read original article](https://aeobench.ai/)
 
 ---
 
-## 16. FreeBSD 15.2 Release Delayed Due to AI-Driven Security Advisories
+## 16. The NSA just exposed the whole AI shitshow [video]
 
-**Author:** mikece  
-**Published:** 12/6/2026, 1:55:37 AM  
+**Author:** Bender  
+**Published:** 12/6/2026, 4:42:03 PM  
 **Categories:** -  
 
-Article URL: https://www.phoronix.com/news/FreeBSD-15.2-RC2 Comments URL: https://news.ycombinator.com/item?id=50780102 Points: 3 # Comments: 1
+Article URL: https://www.youtube.com/watch?v=FgAE-TbwCDY Comments URL: https://news.ycombinator.com/item?id=50785208 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.phoronix.com/news/FreeBSD-15.2-RC2)
+📖 [Read original article](https://www.youtube.com/watch?v=FgAE-TbwCDY)
 
 ---
 
-## 17. Centralized AI Games, Centralized AI Prizes
+## 17. Protesters march in London to demand AI regulation
 
-**Author:** StevenVincent  
-**Published:** 12/6/2026, 1:31:19 AM  
+**Author:** pseudolus  
+**Published:** 12/6/2026, 4:36:48 PM  
 **Categories:** -  
 
-Article URL: https://www.pond.is/p/centralized-ai-games-centralized Comments URL: https://news.ycombinator.com/item?id=50779966 Points: 6 # Comments: 1
+Article URL: https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation Comments URL: https://news.ycombinator.com/item?id=50785156 Points: 4 # Comments: 0
 
-📖 [Read original article](https://www.pond.is/p/centralized-ai-games-centralized)
+📖 [Read original article](https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation)
 
 ---
 
-## 18. Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams
+## 18. AI that can alter what people say during live broadcasts
 
-**Author:** Alien1Being  
-**Published:** 12/6/2026, 1:18:52 AM  
+**Author:** mrkn1  
+**Published:** 12/6/2026, 4:22:54 PM  
 **Categories:** -  
 
-Article URL: https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-driven-scams-continue-to-morph/ Comments URL: https://news.ycombinator.com/item?id=50779873 Points: 2 # Comments: 0
+Article URL: https://www.computerworld.com/article/4244752/microsoft-files-patent-for-ai-that-can-alter-what-people-say-during-live-broadcasts.html Comments URL: https://news.ycombinator.com/item?id=50785033 Points: 3 # Comments: 0
 
-📖 [Read original article](https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-driven-scams-continue-to-morph/)
+📖 [Read original article](https://www.computerworld.com/article/4244752/microsoft-files-patent-for-ai-that-can-alter-what-people-say-during-live-broadcasts.html)
 
 ---
 
-## 19. The No AI Webring
+## 19. Economists study AI's effect on labour. Now it is coming for their jobs
 
-**Author:** pocksuppet  
-**Published:** 12/6/2026, 1:17:16 AM  
+**Author:** mooreds  
+**Published:** 12/6/2026, 4:15:53 PM  
 **Categories:** -  
 
-Article URL: https://baccyflap.com/noai/ Comments URL: https://news.ycombinator.com/item?id=50779862 Points: 2 # Comments: 1
+Article URL: https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da Comments URL: https://news.ycombinator.com/item?id=50784966 Points: 2 # Comments: 0
 
-📖 [Read original article](https://baccyflap.com/noai/)
+📖 [Read original article](https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da)
 
 ---
 
-## 20. Ask HN: Retro computers had BASIC. Should modern computers boot into AI?
+## 20. Pleione: AI Playground with Community
 
-**Author:** amichail  
-**Published:** 12/6/2026, 12:57:40 AM  
+**Author:** octemberr  
+**Published:** 12/6/2026, 4:09:42 PM  
 **Categories:** -  
 
-Wouldn't having school computers boot directly into an AI vibe coding environment encourage students to create their own apps — especially if installing 3rd party apps were prohibited? Comments URL: https://news.ycombinator.com/item?id=50779744 Points: 5 # Comments: 5
+Article URL: https://getpleione.com/en Comments URL: https://news.ycombinator.com/item?id=50784913 Points: 1 # Comments: 1
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50779744)
+📖 [Read original article](https://getpleione.com/en)
 
 ---
