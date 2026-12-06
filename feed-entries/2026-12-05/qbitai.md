@@ -2,12 +2,12 @@
 title: "qbitai - 2026-12-05"
 date: "2026-12-05"
 source: "qbitai"
-count: 10
+count: 8
 ---
 
 # qbitai - 2026-12-05
 
-10 items collected.
+8 items collected.
 
 ---
 
@@ -104,29 +104,5 @@ CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。
 机器的身体可以被丢进火炉，但本事得留下来。
 
 📖 [Read original article](https://www.qbitai.com/2026/12/515122.html)
-
----
-
-## 9. 克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊
-
-**Author:** 梦瑶  
-**Published:** 12/5/2026, 2:55:22 AM  
-**Categories:** 资讯, AI数学  
-
-AI解题就像直接抄答案
-
-📖 [Read original article](https://www.qbitai.com/2026/12/515109.html)
-
----
-
-## 10. 屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了
-
-**Author:** 梦瑶  
-**Published:** 12/5/2026, 2:22:46 AM  
-**Categories:** 资讯  
-
-同一块英伟达板子，开源手搓反杀官方TensorRT？
-
-📖 [Read original article](https://www.qbitai.com/2026/12/515097.html)
 
 ---
