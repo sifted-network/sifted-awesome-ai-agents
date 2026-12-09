@@ -2,251 +2,95 @@
 title: "Hacker News AI - 2026-12-08"
 date: "2026-12-08"
 source: "Hacker News AI"
-count: 20
+count: 7
 ---
 
 # Hacker News AI - 2026-12-08
 
-20 items collected.
+7 items collected.
 
 ---
 
-## 1. OpenAI open-sources textGrain, a watermarking algorithm for AI-generated text
+## 1. McClatchy threatens reporters with disciplinary action if they don't use AI
 
-**Author:** bakigul  
-**Published:** 12/8/2026, 5:38:59 PM  
+**Author:** SLHamlet  
+**Published:** 12/8/2026, 11:56:37 PM  
 **Categories:** -  
 
-Article URL: https://github.com/openai/textgrain/blob/main/README.md Comments URL: https://news.ycombinator.com/item?id=50811506 Points: 1 # Comments: 0
+Article URL: https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/ Comments URL: https://news.ycombinator.com/item?id=50816516 Points: 6 # Comments: 1
 
-📖 [Read original article](https://github.com/openai/textgrain/blob/main/README.md)
+📖 [Read original article](https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/)
 
 ---
 
-## 2. Cory Doctorow on enshittification of AI and fixes for the tech bubble [audio]
+## 2. An open letter to the people building advanced AI
 
-**Author:** tekdude  
-**Published:** 12/8/2026, 5:38:35 PM  
+**Author:** finnlab  
+**Published:** 12/8/2026, 11:48:58 PM  
 **Categories:** -  
 
-Article URL: https://slate.com/podcasts/slate-money/2026/12/cory-doctorow-book-enshittification-tech-bubble-reverse-centaurs-guide-to-life-after-ai Comments URL: https://news.ycombinator.com/item?id=50811498 Points: 1 # Comments: 0
+Article URL: https://whatsyourredline.ai/ Comments URL: https://news.ycombinator.com/item?id=50816455 Points: 5 # Comments: 0
 
-📖 [Read original article](https://slate.com/podcasts/slate-money/2026/12/cory-doctorow-book-enshittification-tech-bubble-reverse-centaurs-guide-to-life-after-ai)
+📖 [Read original article](https://whatsyourredline.ai/)
 
 ---
 
-## 3. Chinese smugglers reroute AI chips through Europe
+## 3. Show HN: NoCompiler – Let AI optimize binaries directly, verified in Lean 4
 
-**Author:** mikelgan  
-**Published:** 12/8/2026, 5:30:56 PM  
+**Author:** testiam  
+**Published:** 12/8/2026, 11:46:06 PM  
 **Categories:** -  
 
-Article URL: https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0 Comments URL: https://news.ycombinator.com/item?id=50811398 Points: 2 # Comments: 0
+NoCompiler is a typed assembly framework for formally verifying memory safety and functional equivalence at the machine-code level, with soundness proofs in Lean 4. It enables formally verified machine-code generation and optimization, regardless of whether the code is written by humans, generated b...
 
-📖 [Read original article](https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0)
+📖 [Read original article](https://nocompiler.dev/)
 
 ---
 
-## 4. Shatale – A card for AI agents, with an MCP server to try in guest mode
+## 4. Could AI unlock your digital secrets? What's at stake
 
-**Author:** shatale  
-**Published:** 12/8/2026, 5:20:51 PM  
+**Author:** jethronethro  
+**Published:** 12/8/2026, 11:44:46 PM  
 **Categories:** -  
 
-Article URL: https://shatale.com/ Comments URL: https://news.ycombinator.com/item?id=50811231 Points: 2 # Comments: 0
+Article URL: https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake Comments URL: https://news.ycombinator.com/item?id=50816410 Points: 5 # Comments: 0
 
-📖 [Read original article](https://shatale.com/)
+📖 [Read original article](https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake)
 
 ---
 
-## 5. Show HN:A data science studio where AI agents can't make up numbers
+## 5. Share of Americans Who Get News from AI Chatbots Has Ticked Up Since 2025
 
-**Author:** thedeepakreddy  
-**Published:** 12/8/2026, 5:12:12 PM  
+**Author:** gnabgib  
+**Published:** 12/8/2026, 11:39:37 PM  
 **Categories:** -  
 
-Article URL: https://www.datasciencestudio.run.place/ Comments URL: https://news.ycombinator.com/item?id=50811096 Points: 1 # Comments: 0
+Article URL: https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/ Comments URL: https://news.ycombinator.com/item?id=50816354 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.datasciencestudio.run.place/)
+📖 [Read original article](https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/)
 
 ---
 
-## 6. Americans Don't Think Sentient AI Should Have Rights, Increasingly Hate It
+## 6. MedLog: A protocol for event-level logging of medical AI
 
-**Author:** lbrito  
-**Published:** 12/8/2026, 5:07:23 PM  
+**Author:** kevinlu310  
+**Published:** 12/8/2026, 11:32:30 PM  
 **Categories:** -  
 
-Article URL: https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/ Comments URL: https://news.ycombinator.com/item?id=50811017 Points: 1 # Comments: 0
+Article URL: https://medlogprotocol.ai/ Comments URL: https://news.ycombinator.com/item?id=50816280 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/)
+📖 [Read original article](https://medlogprotocol.ai/)
 
 ---
 
-## 7. SQLite AI is joining Akamai
+## 7. Cracks Emerge in Memory Supercycle After Threats to AI Demand
 
-**Author:** marcobambini  
-**Published:** 12/8/2026, 5:05:27 PM  
+**Author:** gwu78  
+**Published:** 12/8/2026, 11:29:29 PM  
 **Categories:** -  
 
-Article URL: https://blog.sqlite.ai/sqliteai-is-joining-akamai Comments URL: https://news.ycombinator.com/item?id=50810989 Points: 2 # Comments: 0
+Article URL: https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand Comments URL: https://news.ycombinator.com/item?id=50816243 Points: 4 # Comments: 0
 
-📖 [Read original article](https://blog.sqlite.ai/sqliteai-is-joining-akamai)
-
----
-
-## 8. State of AI 2026 by OpenRouter
-
-**Author:** vinhnx  
-**Published:** 12/8/2026, 5:00:16 PM  
-**Categories:** -  
-
-Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 5 # Comments: 0
-
-📖 [Read original article](https://openrouter.ai/state-of-ai/2026)
-
----
-
-## 9. Is it a good idea to let your personal AI assistant buy you insurance?
-
-**Author:** parthkin  
-**Published:** 12/8/2026, 4:56:39 PM  
-**Categories:** -  
-
-Article URL: https://arxiv.org/abs/2612.08470 Comments URL: https://news.ycombinator.com/item?id=50810841 Points: 1 # Comments: 0
-
-📖 [Read original article](https://arxiv.org/abs/2612.08470)
-
----
-
-## 10. Brazil Builds 7,200-Petaflop AI Powerhouse
-
-**Author:** rbanffy  
-**Published:** 12/8/2026, 4:41:25 PM  
-**Categories:** -  
-
-Article URL: https://spectrum.ieee.org/brazil-ai-supercomputers-llms Comments URL: https://news.ycombinator.com/item?id=50810634 Points: 2 # Comments: 0
-
-📖 [Read original article](https://spectrum.ieee.org/brazil-ai-supercomputers-llms)
-
----
-
-## 11. The NSA Wants to Restrict AI Research That Could Break the Internet's Encryption
-
-**Author:** levicanskij  
-**Published:** 12/8/2026, 4:32:52 PM  
-**Categories:** -  
-
-Article URL: https://soargram.io/content/912190811 Comments URL: https://news.ycombinator.com/item?id=50810528 Points: 2 # Comments: 0
-
-📖 [Read original article](https://soargram.io/content/912190811)
-
----
-
-## 12. Helping the AI bots build you an app
-
-**Author:** apwheele  
-**Published:** 12/8/2026, 4:32:32 PM  
-**Categories:** -  
-
-Article URL: https://andrewpwheeler.com/2026/12/08/helping-the-ai-bots-build-you-an-app/ Comments URL: https://news.ycombinator.com/item?id=50810521 Points: 2 # Comments: 0
-
-📖 [Read original article](https://andrewpwheeler.com/2026/12/08/helping-the-ai-bots-build-you-an-app/)
-
----
-
-## 13. Ask HN: Has AI freed smart people from feeling they owe their brain to society?
-
-**Author:** amichail  
-**Published:** 12/8/2026, 4:30:46 PM  
-**Categories:** -  
-
-It seems that highly intelligent people would no longer feel the need to use their brain power to contribute to society in a useful way since AI now exceeds human intelligence.For example, it would be more socially acceptable now to become a professional chess player.Do you think this is the case? C...
-
-📖 [Read original article](https://news.ycombinator.com/item?id=50810496)
-
----
-
-## 14. OpenAI and Anthropic unveil AI speedometers but no brakes
-
-**Author:** geox  
-**Published:** 12/8/2026, 4:29:16 PM  
-**Categories:** -  
-
-Article URL: https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes Comments URL: https://news.ycombinator.com/item?id=50810474 Points: 1 # Comments: 0
-
-📖 [Read original article](https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes)
-
----
-
-## 15. Models have different opinions on pacing AI when asked in English vs. Chinese
-
-**Author:** sempire  
-**Published:** 12/8/2026, 4:28:45 PM  
-**Categories:** -  
-
-Article URL: https://www.aidangawronski.com/blog/pacing-ai/ Comments URL: https://news.ycombinator.com/item?id=50810470 Points: 1 # Comments: 0
-
-📖 [Read original article](https://www.aidangawronski.com/blog/pacing-ai/)
-
----
-
-## 16. Ask HN: Will AI lead to a redesign of programming languages and compilers?
-
-**Author:** shaydoc  
-**Published:** 12/8/2026, 4:27:12 PM  
-**Categories:** -  
-
-If AI has changed programming forever, why haven't we or it rewritten or redesigned the source language and compiler around this ?Or is that what reinforcement learning will be, aka, AI saying look folks, here's the best way to write and run software now ? Comments URL: https://news.ycombinator.com/...
-
-📖 [Read original article](https://news.ycombinator.com/item?id=50810446)
-
----
-
-## 17. AI companies are trying to avoid scrutiny by banning benchmark tests
-
-**Author:** dualvariable  
-**Published:** 12/8/2026, 4:08:01 PM  
-**Categories:** -  
-
-Article URL: https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175 Comments URL: https://news.ycombinator.com/item?id=50810149 Points: 4 # Comments: 1
-
-📖 [Read original article](https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175)
-
----
-
-## 18. Ringleader: Run, Track, and Share Your AI Coding Agents in One App
-
-**Author:** hasheddan  
-**Published:** 12/8/2026, 4:03:59 PM  
-**Categories:** -  
-
-Article URL: https://ringleader.dev/blog/introducing-ringleader/ Comments URL: https://news.ycombinator.com/item?id=50810093 Points: 2 # Comments: 0
-
-📖 [Read original article](https://ringleader.dev/blog/introducing-ringleader/)
-
----
-
-## 19. AI Could Build My Game in Days. It Could Not Make It Fun
-
-**Author:** chandlernguyen  
-**Published:** 12/8/2026, 4:02:21 PM  
-**Categories:** -  
-
-Article URL: https://chandlernguyen.com/blog/2026/12/07/ai-could-build-my-game-not-make-it-fun/ Comments URL: https://news.ycombinator.com/item?id=50810069 Points: 3 # Comments: 6
-
-📖 [Read original article](https://chandlernguyen.com/blog/2026/12/07/ai-could-build-my-game-not-make-it-fun/)
-
----
-
-## 20. AARP takes systems offline over AI-related security concerns
-
-**Author:** thunderbong  
-**Published:** 12/8/2026, 4:02:08 PM  
-**Categories:** -  
-
-Article URL: https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/ Comments URL: https://news.ycombinator.com/item?id=50810064 Points: 3 # Comments: 0
-
-📖 [Read original article](https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/)
+📖 [Read original article](https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand)
 
 ---
