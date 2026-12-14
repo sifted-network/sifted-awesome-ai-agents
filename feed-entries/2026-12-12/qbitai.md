@@ -2,12 +2,12 @@
 title: "qbitai - 2026-12-12"
 date: "2026-12-12"
 source: "qbitai"
-count: 4
+count: 3
 ---
 
 # qbitai - 2026-12-12
 
-4 items collected.
+3 items collected.
 
 ---
 
@@ -44,17 +44,5 @@ count: 4
 从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”
 
 📖 [Read original article](https://www.qbitai.com/2026/12/516705.html)
-
----
-
-## 4. 京东这个Personal Agent，已经进化到替我尽孝了
-
-**Author:** 一水  
-**Published:** 12/12/2026, 2:40:24 AM  
-**Categories:** 资讯, 首页轮播, 京东  
-
-把自家生态整闭环了…
-
-📖 [Read original article](https://www.qbitai.com/2026/12/516677.html)
 
 ---
