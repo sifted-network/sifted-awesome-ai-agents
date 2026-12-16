@@ -11,7 +11,7 @@ count: 2
 
 ---
 
-## 1. The AI clone economy
+## 1. We might be easier to clone than we think
 
 **Author:** James O'Donnell  
 **Published:** 12/14/2026, 6:07:49 PM  
