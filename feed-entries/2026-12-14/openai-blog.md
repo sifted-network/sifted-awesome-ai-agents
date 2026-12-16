@@ -59,7 +59,19 @@ OpenAI outlines how it plans to keep AI research under human direction and why i
 
 ---
 
-## 5. How teams across MIXI build software with Codex
+## 5. Ollive AI keeps agents in check with the Decisions API and Codex
+
+**Author:** -  
+**Published:** 12/14/2026, 12:00:00 AM  
+**Categories:** -  
+
+Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
+
+📖 [Read original article](https://openai.com/business/customer-stories/ollive-ai-decisions-api)
+
+---
+
+## 6. How teams across MIXI build software with Codex
 
 **Author:** -  
 **Published:** 12/14/2026, 12:00:00 AM  
@@ -71,7 +83,7 @@ MIXI uses Codex to test mobile games and build tools across teams. One employee 
 
 ---
 
-## 6. At CodeRabbit, a designer turns ideas into software with Codex
+## 7. At CodeRabbit, a designer turns ideas into software with Codex
 
 **Author:** -  
 **Published:** 12/14/2026, 12:00:00 AM  
@@ -80,17 +92,5 @@ MIXI uses Codex to test mobile games and build tools across teams. One employee 
 From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
 
 📖 [Read original article](https://openai.com/business/customer-stories/coderabbit-design-production-codex)
-
----
-
-## 7. Ollive AI keeps agents in check with the Decisions API and Codex
-
-**Author:** -  
-**Published:** 12/14/2026, 12:00:00 AM  
-**Categories:** -  
-
-Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
-
-📖 [Read original article](https://openai.com/business/customer-stories/ollive-ai-decisions-api)
 
 ---
