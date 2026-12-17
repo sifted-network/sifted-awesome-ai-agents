@@ -2,12 +2,12 @@
 title: "OpenAI Blog - 2026-12-14"
 date: "2026-12-14"
 source: "OpenAI Blog"
-count: 4
+count: 3
 ---
 
 # OpenAI Blog - 2026-12-14
 
-4 items collected.
+3 items collected.
 
 ---
 
@@ -44,17 +44,5 @@ Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voi
 Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
 
 📖 [Read original article](https://openai.com/index/is-insurance-the-answer)
-
----
-
-## 4. Preserving human understanding in the age of superintelligence
-
-**Author:** -  
-**Published:** 12/14/2026, 12:00:00 PM  
-**Categories:** Company  
-
-OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
-
-📖 [Read original article](https://openai.com/index/preserving-human-understanding)
 
 ---
