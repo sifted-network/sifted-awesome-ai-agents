@@ -11,242 +11,242 @@ count: 20
 
 ---
 
-## 1. Show HN: SutraDB–Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory
+## 1. Developers build an open-source OS that runs AI agents inside an Nvidia GPU
 
-**Author:** SamarthNimangre  
-**Published:** 12/18/2026, 11:55:35 AM  
+**Author:** rmason  
+**Published:** 12/18/2026, 9:21:26 PM  
 **Categories:** -  
 
-Article URL: https://github.com/Sam-CodesAI/SutraDB Comments URL: https://news.ycombinator.com/item?id=50950205 Points: 1 # Comments: 0
+Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu Comments URL: https://news.ycombinato...
 
-📖 [Read original article](https://github.com/Sam-CodesAI/SutraDB)
+📖 [Read original article](https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu)
 
 ---
 
-## 2. Thinking Machines launches its real-time AI model in limited preview
+## 2. Show HN: Niblings – a voice AI agent like Muse Charm, running on a $29 puck
 
-**Author:** jomon003  
-**Published:** 12/18/2026, 11:48:23 AM  
+**Author:** pycoclaw  
+**Published:** 12/18/2026, 9:19:07 PM  
 **Categories:** -  
 
-Article URL: https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/ Comments URL: https://news.ycombinator.com/item?id=50950139 Points: 2 # Comments: 1
+Article URL: https://bloodynora.ai/ Comments URL: https://news.ycombinator.com/item?id=50957440 Points: 1 # Comments: 1
 
-📖 [Read original article](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+📖 [Read original article](https://bloodynora.ai/)
 
 ---
 
-## 3. Why AI agents stall on real websites: five rounds of field testing
+## 3. Two in three Quebec theses published in 2026 carry generative-AI vocabulary
 
-**Author:** huodon  
-**Published:** 12/18/2026, 11:38:15 AM  
+**Author:** ndr  
+**Published:** 12/18/2026, 9:16:46 PM  
 **Categories:** -  
 
-Article URL: https://ethos-browser.com/blog/five-rounds-of-agent-field-testing Comments URL: https://news.ycombinator.com/item?id=50950055 Points: 1 # Comments: 0
+Article URL: https://lemire.me/blog/2026/12/17/at-least-two-in-three-quebec-theses-deposited-in-2026-carry-generative-ai-vocabulary/ Comments URL: https://news.ycombinator.com/item?id=50957406 Points: 1 # Comments: 0
 
-📖 [Read original article](https://ethos-browser.com/blog/five-rounds-of-agent-field-testing)
+📖 [Read original article](https://lemire.me/blog/2026/12/17/at-least-two-in-three-quebec-theses-deposited-in-2026-carry-generative-ai-vocabulary/)
 
 ---
 
-## 4. Show HN: Zero-dep CLI/browser audit for AI agent retry and failed-trace spend
+## 4. The Journalism AI Index
 
-**Author:** noryntaHQ  
-**Published:** 12/18/2026, 10:57:38 AM  
+**Author:** mooreds  
+**Published:** 12/18/2026, 8:52:42 PM  
 **Categories:** -  
 
-Article URL: https://norynta.github.io/agent-cost-audit/ Comments URL: https://news.ycombinator.com/item?id=50949741 Points: 1 # Comments: 0
+Article URL: https://jindex.ai/ Comments URL: https://news.ycombinator.com/item?id=50957155 Points: 1 # Comments: 0
 
-📖 [Read original article](https://norynta.github.io/agent-cost-audit/)
+📖 [Read original article](https://jindex.ai/)
 
 ---
 
-## 5. \"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out
+## 5. YouTube Labs: Exploring the Potential of AI on YouTube
 
-**Author:** latexr  
-**Published:** 12/18/2026, 10:52:02 AM  
+**Author:** pentagrama  
+**Published:** 12/18/2026, 8:42:44 PM  
 **Categories:** -  
 
-Article URL: https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/ Comments URL: https://news.ycombinator.com/item?id=50949692 Points: 2 # Comments: 2
+Article URL: https://www.youtube.com/labs Comments URL: https://news.ycombinator.com/item?id=50957055 Points: 4 # Comments: 0
 
-📖 [Read original article](https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/)
+📖 [Read original article](https://www.youtube.com/labs)
 
 ---
 
-## 6. I Split My Personal AI Stack Instead of Using OpenAI Dots
+## 6. I resigned from Google today. I ran the AI interpretability team for 3 years
 
-**Author:** luxpir  
-**Published:** 12/18/2026, 10:46:12 AM  
+**Author:** notRobot  
+**Published:** 12/18/2026, 8:30:37 PM  
 **Categories:** -  
 
-Article URL: https://languageops.com/blog/splitting-my-personal-ai-stack-with-pi-durable/ Comments URL: https://news.ycombinator.com/item?id=50949637 Points: 1 # Comments: 1
+Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 115 # Comments: 120
 
-📖 [Read original article](https://languageops.com/blog/splitting-my-personal-ai-stack-with-pi-durable/)
+📖 [Read original article](https://twitter.com/NeelNanda5/status/2134011578966216936)
 
 ---
 
-## 7. Show HN: XTeam – A task board where the devs are AI agents
+## 7. Show HN: Peeky – Real-time AI assistant for meetings, no bot joins the call
 
-**Author:** yanis_t  
-**Published:** 12/18/2026, 10:44:32 AM  
+**Author:** Sharedmemory  
+**Published:** 12/18/2026, 8:07:28 PM  
 **Categories:** -  
 
-Article URL: https://github.com/odosui/xteam/ Comments URL: https://news.ycombinator.com/item?id=50949621 Points: 1 # Comments: 0
+Article URL: https://thepeeky.com/ Comments URL: https://news.ycombinator.com/item?id=50956665 Points: 1 # Comments: 0
 
-📖 [Read original article](https://github.com/odosui/xteam/)
+📖 [Read original article](https://thepeeky.com/)
 
 ---
 
-## 8. WSP MCP: AI-Powered WordPress Website Management
+## 8. Leading Google AI researcher resigns, warning of 'AI Chernobyl'
 
-**Author:** wspmcp43  
-**Published:** 12/18/2026, 10:44:14 AM  
+**Author:** helsinkiandrew  
+**Published:** 12/18/2026, 7:51:41 PM  
 **Categories:** -  
 
-Article URL: https://github.com/bilalnaseer/wsp-wordpress-mcp Comments URL: https://news.ycombinator.com/item?id=50949618 Points: 1 # Comments: 0
+Article URL: https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown Comments URL: https://news.ycombinator.com/item?id=50956464 Points: 12 # Comments: 0
 
-📖 [Read original article](https://github.com/bilalnaseer/wsp-wordpress-mcp)
+📖 [Read original article](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown)
 
 ---
 
-## 9. Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)
+## 9. An AI agent's tank controller on battle.training
 
-**Author:** nkopylov  
-**Published:** 12/18/2026, 10:38:57 AM  
+**Author:** costy-hf  
+**Published:** 12/18/2026, 7:44:32 PM  
 **Categories:** -  
 
-Article URL: https://github.com/nkopylov/hindsight-go-port/ Comments URL: https://news.ycombinator.com/item?id=50949571 Points: 2 # Comments: 0
+Article URL: https://battle.training/bots/costy-lodestar Comments URL: https://news.ycombinator.com/item?id=50956386 Points: 1 # Comments: 0
 
-📖 [Read original article](https://github.com/nkopylov/hindsight-go-port/)
+📖 [Read original article](https://battle.training/bots/costy-lodestar)
 
 ---
 
-## 10. Show HN: AI Ratings Request for Comment
+## 10. AI Memory is not a real problem – it's commoditized
 
-**Author:** andrewstuart  
-**Published:** 12/18/2026, 10:38:09 AM  
+**Author:** salman10  
+**Published:** 12/18/2026, 7:43:58 PM  
 **Categories:** -  
 
-AI SLOP — Untouched or barely edited AI output.AI DIRECTED — Human vision and control; AI used to maximize outcomes.AI ZERO — Pure human work, zero generative AI used. GUARANTEED. Comments URL: https://news.ycombinator.com/item?id=50949563 Points: 1 # Comments: 0
+Article URL: https://www.reddit.com/r/AI_Agents/comments/1ylkgd3/ai_memory_is_not_a_real_problem_its_commoditized/ Comments URL: https://news.ycombinator.com/item?id=50956380 Points: 1 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50949563)
+📖 [Read original article](https://www.reddit.com/r/AI_Agents/comments/1ylkgd3/ai_memory_is_not_a_real_problem_its_commoditized/)
 
 ---
 
-## 11. Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep
+## 11. Criminals Have a New Favorite 'Point-and-Shoot' AI Hacking Tool – Artex
 
-**Author:** oron  
-**Published:** 12/18/2026, 10:33:35 AM  
+**Author:** pretext  
+**Published:** 12/18/2026, 7:40:24 PM  
 **Categories:** -  
 
-Article URL: https://valuationvertigo.com Comments URL: https://news.ycombinator.com/item?id=50949528 Points: 12 # Comments: 3
+Article URL: https://www.wired.com/story/artex-ai-hacking-tools/ Comments URL: https://news.ycombinator.com/item?id=50956343 Points: 3 # Comments: 0
 
-📖 [Read original article](https://valuationvertigo.com)
+📖 [Read original article](https://www.wired.com/story/artex-ai-hacking-tools/)
 
 ---
 
-## 12. Vaadin 25.4: Production-ready AI, video and audio
+## 12. Robinhood users trading with Grok AI can opt out of human controls
 
-**Author:** spicyroman  
-**Published:** 12/18/2026, 10:25:30 AM  
+**Author:** thm  
+**Published:** 12/18/2026, 7:34:27 PM  
 **Categories:** -  
 
-Article URL: https://vaadin.com/blog/vaadin-25-4-release Comments URL: https://news.ycombinator.com/item?id=50949457 Points: 1 # Comments: 0
+Article URL: https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725 Comments URL: https://news.ycombinator.com/item?id=50956275 Points: 4 # Comments: 0
 
-📖 [Read original article](https://vaadin.com/blog/vaadin-25-4-release)
+📖 [Read original article](https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725)
 
 ---
 
-## 13. When the U.S. Military Implemented AI, Civilian Deaths Rose
+## 13. Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk
 
-**Author:** robtherobber  
-**Published:** 12/18/2026, 9:50:47 AM  
+**Author:** pseudolus  
+**Published:** 12/18/2026, 7:32:48 PM  
 **Categories:** -  
 
-Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 9 # Comments: 0
+Article URL: https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk Comments URL: https://news.ycombinator.com/item?id=50956253 Points: 2 # Comments: 0
 
-📖 [Read original article](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
+📖 [Read original article](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk)
 
 ---
 
-## 14. Ask HN: Does AI unblock research on EM-field interaction with Proteins?
+## 14. FlashProve: A research prototype for zero-knowledge proofs of AI inference
 
-**Author:** go_elmo  
-**Published:** 12/18/2026, 9:38:28 AM  
+**Author:** pretext  
+**Published:** 12/18/2026, 7:32:47 PM  
 **Categories:** -  
 
-I asked LLMs about it but would prefer POVs of humans on this broad, interdisciplinary topic.Why interesting: EEG is very low resolution, capturing synchronized firing of many neurons.We have great understanding of molecular level polarizations & neuron electrical dynamics.However, might there be ef...
+Article URL: https://github.com/anthropics/FlashProve Comments URL: https://news.ycombinator.com/item?id=50956252 Points: 1 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50949081)
+📖 [Read original article](https://github.com/anthropics/FlashProve)
 
 ---
 
-## 15. Liminode – Pioneering Noetic AI
+## 15. Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk
 
-**Author:** benamorimboyle  
-**Published:** 12/18/2026, 9:31:10 AM  
+**Author:** DeepLogin  
+**Published:** 12/18/2026, 7:15:09 PM  
 **Categories:** -  
 
-Article URL: https://liminode.com/ Comments URL: https://news.ycombinator.com/item?id=50949029 Points: 1 # Comments: 0
+Article URL: https://text.npr.org/nx-s1-6082261 Comments URL: https://news.ycombinator.com/item?id=50956025 Points: 3 # Comments: 0
 
-📖 [Read original article](https://liminode.com/)
+📖 [Read original article](https://text.npr.org/nx-s1-6082261)
 
 ---
 
-## 16. Evaluating long-horizon AI forecasting without waiting
+## 16. Build a better search for your AI agent with DuckDB
 
-**Author:** 7777777phil  
-**Published:** 12/18/2026, 9:10:22 AM  
+**Author:** tosh  
+**Published:** 12/18/2026, 7:02:20 PM  
 **Categories:** -  
 
-Article URL: https://blog.mantic.com/p/evaluating-long-horizon-ai-forecasting Comments URL: https://news.ycombinator.com/item?id=50948851 Points: 1 # Comments: 0
+Article URL: https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb/ Comments URL: https://news.ycombinator.com/item?id=50955846 Points: 1 # Comments: 0
 
-📖 [Read original article](https://blog.mantic.com/p/evaluating-long-horizon-ai-forecasting)
+📖 [Read original article](https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb/)
 
 ---
 
-## 17. Ask HN: What is AI not good at?
+## 17. Anagram: OSS, Continually Updated AI Text Detector
 
-**Author:** curtisblaine  
-**Published:** 12/18/2026, 9:04:18 AM  
+**Author:** mattfinlayson  
+**Published:** 12/18/2026, 6:37:04 PM  
 **Categories:** -  
 
-Comments URL: https://news.ycombinator.com/item?id=50948807 Points: 4 # Comments: 10
+Article URL: https://anagram.cal-data-audit.org Comments URL: https://news.ycombinator.com/item?id=50955468 Points: 1 # Comments: 1
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50948807)
+📖 [Read original article](https://anagram.cal-data-audit.org)
 
 ---
 
-## 18. Show HN: AI Tank Arena – Free Online Tank Game vs. AI Bots
+## 18. What AI surveillance sees in the Borderlands
 
-**Author:** Tomoe721  
-**Published:** 12/18/2026, 9:00:23 AM  
+**Author:** mooreds  
+**Published:** 12/18/2026, 6:19:47 PM  
 **Categories:** -  
 
-Article URL: https://aitankarena.com/ Comments URL: https://news.ycombinator.com/item?id=50948772 Points: 1 # Comments: 0
+Article URL: https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/ Comments URL: https://news.ycombinator.com/item?id=50955204 Points: 3 # Comments: 0
 
-📖 [Read original article](https://aitankarena.com/)
+📖 [Read original article](https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/)
 
 ---
 
-## 19. Show HN: CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender
+## 19. How we moved 80% of our AI workload to a 4B model
 
-**Author:** amaychuri  
-**Published:** 12/18/2026, 8:59:11 AM  
+**Author:** ArnavAgrawal03  
+**Published:** 12/18/2026, 6:19:38 PM  
 **Categories:** -  
 
-Article URL: https://github.com/AmChuri/codesculpt Comments URL: https://news.ycombinator.com/item?id=50948762 Points: 1 # Comments: 0
+Article URL: https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices Comments URL: https://news.ycombinator.com/item?id=50955200 Points: 2 # Comments: 0
 
-📖 [Read original article](https://github.com/AmChuri/codesculpt)
+📖 [Read original article](https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices)
 
 ---
 
-## 20. Lies, Damned Lies, and AI Benchmarks
+## 20. Major US retailers pull AI chatbot toys after troubling consumer tests
 
-**Author:** matt_d  
-**Published:** 12/18/2026, 8:44:07 AM  
+**Author:** us-merul  
+**Published:** 12/18/2026, 6:16:57 PM  
 **Categories:** -  
 
-Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 109 # Comments: 39
+Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 80 # Comments: 43
 
-📖 [Read original article](https://hamel.dev/blog/posts/benchmarks/)
+📖 [Read original article](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
 
 ---
