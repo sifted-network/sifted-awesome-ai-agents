@@ -2,167 +2,251 @@
 title: "Hacker News AI - 2026-12-18"
 date: "2026-12-18"
 source: "Hacker News AI"
-count: 13
+count: 20
 ---
 
 # Hacker News AI - 2026-12-18
 
-13 items collected.
+20 items collected.
 
 ---
 
-## 1. Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama
+## 1. Show HN: SutraDB–Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory
 
-**Author:** arsenapostolov  
-**Published:** 12/18/2026, 3:59:41 AM  
+**Author:** SamarthNimangre  
+**Published:** 12/18/2026, 11:55:35 AM  
 **Categories:** -  
 
-Article URL: https://github.com/SikamikanikoBG/patzer Comments URL: https://news.ycombinator.com/item?id=50946799 Points: 1 # Comments: 0
+Article URL: https://github.com/Sam-CodesAI/SutraDB Comments URL: https://news.ycombinator.com/item?id=50950205 Points: 1 # Comments: 0
 
-📖 [Read original article](https://github.com/SikamikanikoBG/patzer)
+📖 [Read original article](https://github.com/Sam-CodesAI/SutraDB)
 
 ---
 
-## 2. ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)
+## 2. Thinking Machines launches its real-time AI model in limited preview
 
-**Author:** wondersky  
-**Published:** 12/18/2026, 3:40:42 AM  
+**Author:** jomon003  
+**Published:** 12/18/2026, 11:48:23 AM  
 **Categories:** -  
 
-Article URL: https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765 Comments URL: https://news.ycombinator.com/item?id=50946672 Points: 2 # Comments: 0
+Article URL: https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/ Comments URL: https://news.ycombinator.com/item?id=50950139 Points: 2 # Comments: 1
 
-📖 [Read original article](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765)
+📖 [Read original article](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
 
 ---
 
-## 3. Banks Facing AI-Fueled Cyberattacks from State Actors
+## 3. Why AI agents stall on real websites: five rounds of field testing
 
-**Author:** ViktorRay  
-**Published:** 12/18/2026, 3:39:26 AM  
+**Author:** huodon  
+**Published:** 12/18/2026, 11:38:15 AM  
 **Categories:** -  
 
-Article URL: https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930 Comments URL: https://news.ycombinator.com/item?id=50946660 Points: 1 # Comments: 0
+Article URL: https://ethos-browser.com/blog/five-rounds-of-agent-field-testing Comments URL: https://news.ycombinator.com/item?id=50950055 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930)
+📖 [Read original article](https://ethos-browser.com/blog/five-rounds-of-agent-field-testing)
 
 ---
 
-## 4. Open Bot: AI Coworkers Ready for the Enterprise
+## 4. Show HN: Zero-dep CLI/browser audit for AI agent retry and failed-trace spend
 
-**Author:** rmason  
-**Published:** 12/18/2026, 3:38:58 AM  
+**Author:** noryntaHQ  
+**Published:** 12/18/2026, 10:57:38 AM  
 **Categories:** -  
 
-Article URL: https://open.bot Comments URL: https://news.ycombinator.com/item?id=50946654 Points: 1 # Comments: 0
+Article URL: https://norynta.github.io/agent-cost-audit/ Comments URL: https://news.ycombinator.com/item?id=50949741 Points: 1 # Comments: 0
 
-📖 [Read original article](https://open.bot)
+📖 [Read original article](https://norynta.github.io/agent-cost-audit/)
 
 ---
 
-## 5. The day AI saves you is where your sense of what's real came from
+## 5. \"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out
 
-**Author:** momentmaker  
-**Published:** 12/18/2026, 3:26:23 AM  
+**Author:** latexr  
+**Published:** 12/18/2026, 10:52:02 AM  
 **Categories:** -  
 
-Article URL: https://pilgrima.ge/p/where-the-feel-comes-from Comments URL: https://news.ycombinator.com/item?id=50946560 Points: 1 # Comments: 0
+Article URL: https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/ Comments URL: https://news.ycombinator.com/item?id=50949692 Points: 2 # Comments: 2
 
-📖 [Read original article](https://pilgrima.ge/p/where-the-feel-comes-from)
+📖 [Read original article](https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/)
 
 ---
 
-## 6. The AI revolution in math is Science's 2026 Breakthrough of the Year
+## 6. I Split My Personal AI Stack Instead of Using OpenAI Dots
 
-**Author:** geox  
-**Published:** 12/18/2026, 3:23:53 AM  
+**Author:** luxpir  
+**Published:** 12/18/2026, 10:46:12 AM  
 **Categories:** -  
 
-Article URL: https://www.science.org/content/article/breakthrough-2026 Comments URL: https://news.ycombinator.com/item?id=50946534 Points: 1 # Comments: 0
+Article URL: https://languageops.com/blog/splitting-my-personal-ai-stack-with-pi-durable/ Comments URL: https://news.ycombinator.com/item?id=50949637 Points: 1 # Comments: 1
 
-📖 [Read original article](https://www.science.org/content/article/breakthrough-2026)
+📖 [Read original article](https://languageops.com/blog/splitting-my-personal-ai-stack-with-pi-durable/)
 
 ---
 
-## 7. US drafting rule to require location trackers inside AI chips
+## 7. Show HN: XTeam – A task board where the devs are AI agents
 
-**Author:** wondersky  
-**Published:** 12/18/2026, 3:11:20 AM  
+**Author:** yanis_t  
+**Published:** 12/18/2026, 10:44:32 AM  
 **Categories:** -  
 
-Article URL: https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/ Comments URL: https://news.ycombinator.com/item?id=50946439 Points: 4 # Comments: 0
+Article URL: https://github.com/odosui/xteam/ Comments URL: https://news.ycombinator.com/item?id=50949621 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/)
+📖 [Read original article](https://github.com/odosui/xteam/)
 
 ---
 
-## 8. The path to an AI-native SDLC: where and how to start
+## 8. WSP MCP: AI-Powered WordPress Website Management
 
-**Author:** firesteelrain  
-**Published:** 12/18/2026, 2:39:50 AM  
+**Author:** wspmcp43  
+**Published:** 12/18/2026, 10:44:14 AM  
 **Categories:** -  
 
-Article URL: https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start Comments URL: https://news.ycombinator.com/item?id=50946236 Points: 1 # Comments: 0
+Article URL: https://github.com/bilalnaseer/wsp-wordpress-mcp Comments URL: https://news.ycombinator.com/item?id=50949618 Points: 1 # Comments: 0
 
-📖 [Read original article](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
+📖 [Read original article](https://github.com/bilalnaseer/wsp-wordpress-mcp)
 
 ---
 
-## 9. Show HN: AI Code Review – open-source PR reviewer where a verifier argues back
+## 9. Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)
 
-**Author:** hemanth2k  
-**Published:** 12/18/2026, 2:37:38 AM  
+**Author:** nkopylov  
+**Published:** 12/18/2026, 10:38:57 AM  
 **Categories:** -  
 
-A self-hosted PR reviewer for GitHub and Bitbucket.You comment /ai-review on a pull request; four agents (security, correctness, reliability, bloat) review it, then a separate model tries to prove each finding wrong before anything is posted.It also learns from your replies: answer a finding with "b...
+Article URL: https://github.com/nkopylov/hindsight-go-port/ Comments URL: https://news.ycombinator.com/item?id=50949571 Points: 2 # Comments: 0
 
-📖 [Read original article](https://hemanth1999k.github.io/ai-code-review/)
+📖 [Read original article](https://github.com/nkopylov/hindsight-go-port/)
 
 ---
 
-## 10. The AI Native Dictionary for 2027
+## 10. Show HN: AI Ratings Request for Comment
 
-**Author:** tech-pulse  
-**Published:** 12/18/2026, 2:35:35 AM  
+**Author:** andrewstuart  
+**Published:** 12/18/2026, 10:38:09 AM  
 **Categories:** -  
 
-Article URL: https://keithbrown.com/ai-native-dictionary-2027 Comments URL: https://news.ycombinator.com/item?id=50946205 Points: 1 # Comments: 0
+AI SLOP — Untouched or barely edited AI output.AI DIRECTED — Human vision and control; AI used to maximize outcomes.AI ZERO — Pure human work, zero generative AI used. GUARANTEED. Comments URL: https://news.ycombinator.com/item?id=50949563 Points: 1 # Comments: 0
 
-📖 [Read original article](https://keithbrown.com/ai-native-dictionary-2027)
+📖 [Read original article](https://news.ycombinator.com/item?id=50949563)
 
 ---
 
-## 11. We audited 30 major websites for /llms.txt, robots.txt, and AI bot WAF blocks
+## 11. Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep
 
-**Author:** shandonghengji  
-**Published:** 12/18/2026, 2:12:41 AM  
+**Author:** oron  
+**Published:** 12/18/2026, 10:33:35 AM  
 **Categories:** -  
 
-Article URL: https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026 Comments URL: https://news.ycombinator.com/item?id=50946037 Points: 1 # Comments: 0
+Article URL: https://valuationvertigo.com Comments URL: https://news.ycombinator.com/item?id=50949528 Points: 12 # Comments: 3
 
-📖 [Read original article](https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026)
+📖 [Read original article](https://valuationvertigo.com)
 
 ---
 
-## 12. Re: Functorial HMS for Acyclic Cluster Varieties (or professor/AI scoop postdoc)
+## 12. Vaadin 25.4: Production-ready AI, video and audio
 
-**Author:** mustache_kimono  
-**Published:** 12/18/2026, 1:26:31 AM  
+**Author:** spicyroman  
+**Published:** 12/18/2026, 10:25:30 AM  
 **Categories:** -  
 
-Article URL: https://sites.google.com/view/josiehlavinka/statement-on-functorial-hms-for-acyclic-cluster-varieties?pli=1&authuser=0 Comments URL: https://news.ycombinator.com/item?id=50945718 Points: 1 # Comments: 1
+Article URL: https://vaadin.com/blog/vaadin-25-4-release Comments URL: https://news.ycombinator.com/item?id=50949457 Points: 1 # Comments: 0
 
-📖 [Read original article](https://sites.google.com/view/josiehlavinka/statement-on-functorial-hms-for-acyclic-cluster-varieties?pli=1&authuser=0)
+📖 [Read original article](https://vaadin.com/blog/vaadin-25-4-release)
 
 ---
 
-## 13. AI Sandboxes: 120 sandboxing tools for AI agents
+## 13. When the U.S. Military Implemented AI, Civilian Deaths Rose
 
-**Author:** jamesmurdza  
-**Published:** 12/18/2026, 1:17:10 AM  
+**Author:** robtherobber  
+**Published:** 12/18/2026, 9:50:47 AM  
 **Categories:** -  
 
-Article URL: https://github.com/jamesmurdza/awesome-ai-sandboxes/ Comments URL: https://news.ycombinator.com/item?id=50945634 Points: 2 # Comments: 0
+Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 9 # Comments: 0
 
-📖 [Read original article](https://github.com/jamesmurdza/awesome-ai-sandboxes/)
+📖 [Read original article](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/)
+
+---
+
+## 14. Ask HN: Does AI unblock research on EM-field interaction with Proteins?
+
+**Author:** go_elmo  
+**Published:** 12/18/2026, 9:38:28 AM  
+**Categories:** -  
+
+I asked LLMs about it but would prefer POVs of humans on this broad, interdisciplinary topic.Why interesting: EEG is very low resolution, capturing synchronized firing of many neurons.We have great understanding of molecular level polarizations & neuron electrical dynamics.However, might there be ef...
+
+📖 [Read original article](https://news.ycombinator.com/item?id=50949081)
+
+---
+
+## 15. Liminode – Pioneering Noetic AI
+
+**Author:** benamorimboyle  
+**Published:** 12/18/2026, 9:31:10 AM  
+**Categories:** -  
+
+Article URL: https://liminode.com/ Comments URL: https://news.ycombinator.com/item?id=50949029 Points: 1 # Comments: 0
+
+📖 [Read original article](https://liminode.com/)
+
+---
+
+## 16. Evaluating long-horizon AI forecasting without waiting
+
+**Author:** 7777777phil  
+**Published:** 12/18/2026, 9:10:22 AM  
+**Categories:** -  
+
+Article URL: https://blog.mantic.com/p/evaluating-long-horizon-ai-forecasting Comments URL: https://news.ycombinator.com/item?id=50948851 Points: 1 # Comments: 0
+
+📖 [Read original article](https://blog.mantic.com/p/evaluating-long-horizon-ai-forecasting)
+
+---
+
+## 17. Ask HN: What is AI not good at?
+
+**Author:** curtisblaine  
+**Published:** 12/18/2026, 9:04:18 AM  
+**Categories:** -  
+
+Comments URL: https://news.ycombinator.com/item?id=50948807 Points: 4 # Comments: 10
+
+📖 [Read original article](https://news.ycombinator.com/item?id=50948807)
+
+---
+
+## 18. Show HN: AI Tank Arena – Free Online Tank Game vs. AI Bots
+
+**Author:** Tomoe721  
+**Published:** 12/18/2026, 9:00:23 AM  
+**Categories:** -  
+
+Article URL: https://aitankarena.com/ Comments URL: https://news.ycombinator.com/item?id=50948772 Points: 1 # Comments: 0
+
+📖 [Read original article](https://aitankarena.com/)
+
+---
+
+## 19. Show HN: CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender
+
+**Author:** amaychuri  
+**Published:** 12/18/2026, 8:59:11 AM  
+**Categories:** -  
+
+Article URL: https://github.com/AmChuri/codesculpt Comments URL: https://news.ycombinator.com/item?id=50948762 Points: 1 # Comments: 0
+
+📖 [Read original article](https://github.com/AmChuri/codesculpt)
+
+---
+
+## 20. Lies, Damned Lies, and AI Benchmarks
+
+**Author:** matt_d  
+**Published:** 12/18/2026, 8:44:07 AM  
+**Categories:** -  
+
+Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 109 # Comments: 39
+
+📖 [Read original article](https://hamel.dev/blog/posts/benchmarks/)
 
 ---
