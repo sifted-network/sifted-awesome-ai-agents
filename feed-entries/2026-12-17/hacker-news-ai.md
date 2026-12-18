@@ -2,251 +2,95 @@
 title: "Hacker News AI - 2026-12-17"
 date: "2026-12-17"
 source: "Hacker News AI"
-count: 20
+count: 7
 ---
 
 # Hacker News AI - 2026-12-17
 
-20 items collected.
+7 items collected.
 
 ---
 
-## 1. 'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)
+## 1. The year AI blindsided math [video]
 
-**Author:** 1659447091  
-**Published:** 12/17/2026, 9:43:56 PM  
+**Author:** mgh2  
+**Published:** 12/17/2026, 11:54:03 PM  
 **Categories:** -  
 
-Article URL: https://www.bbc.com/news/articles/c6kg7leedxvlo Comments URL: https://news.ycombinator.com/item?id=50943219 Points: 1 # Comments: 0
+Article URL: https://www.youtube.com/watch?v=-cc1C_UGvjU Comments URL: https://news.ycombinator.com/item?id=50944882 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.bbc.com/news/articles/c6kg7leedxvlo)
+📖 [Read original article](https://www.youtube.com/watch?v=-cc1C_UGvjU)
 
 ---
 
-## 2. Afaia: Agentic Framework for AI-Driven Analysis
+## 2. Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act
 
-**Author:** pantelisrodis  
-**Published:** 12/17/2026, 9:42:18 PM  
+**Author:** thisislife2  
+**Published:** 12/17/2026, 11:53:57 PM  
 **Categories:** -  
 
-Article URL: https://github.com/rodispantelis/AFAIA Comments URL: https://news.ycombinator.com/item?id=50943190 Points: 1 # Comments: 0
+Article URL: https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/ Comments URL: https://news.ycombinator.com/item?id=50944875 Points: 2 # Comments: 0
 
-📖 [Read original article](https://github.com/rodispantelis/AFAIA)
+📖 [Read original article](https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/)
 
 ---
 
-## 3. Marshall AI
+## 3. Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning
 
-**Author:** gregsadetsky  
-**Published:** 12/17/2026, 9:42:17 PM  
+**Author:** georgeven  
+**Published:** 12/17/2026, 11:52:12 PM  
 **Categories:** -  
 
-Article URL: https://whoismarshall.com/ Comments URL: https://news.ycombinator.com/item?id=50943189 Points: 1 # Comments: 0
+Article URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959 Comments URL: https://news.ycombinator.com/item?id=50944858 Points: 2 # Comments: 0
 
-📖 [Read original article](https://whoismarshall.com/)
+📖 [Read original article](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959)
 
 ---
 
-## 4. Google's AI traffic light project now covers 44 Seattle intersections
+## 4. Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search
 
-**Author:** bahmboo  
-**Published:** 12/17/2026, 9:34:12 PM  
+**Author:** hn_acker  
+**Published:** 12/17/2026, 11:51:32 PM  
 **Categories:** -  
 
-Article URL: https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/ Comments URL: https://news.ycombinator.com/item?id=50943101 Points: 1 # Comments: 3
+Article URL: https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search Comments URL: https://news.ycombinator.com/item?id=50944851 Points: 7 # Comments: 0
 
-📖 [Read original article](https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/)
+📖 [Read original article](https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search)
 
 ---
 
-## 5. AI companies said the quiet part out loud
+## 5. \"Using AI is mandatory. Refusing has consequences.\"
 
-**Author:** coryalthoff  
-**Published:** 12/17/2026, 9:33:07 PM  
+**Author:** SLHamlet  
+**Published:** 12/17/2026, 11:38:19 PM  
 **Categories:** -  
 
-Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 18 # Comments: 1
+Article URL: https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/ Comments URL: https://news.ycombinator.com/item?id=50944706 Points: 8 # Comments: 4
 
-📖 [Read original article](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud)
+📖 [Read original article](https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/)
 
 ---
 
-## 6. Open-Source: Remove ?googsrc=AI-UK from URL Chrome extension
+## 6. Sophie Rain Made $120M on OnlyFans. Will AI Take Her Job?
 
-**Author:** michael-sumner  
-**Published:** 12/17/2026, 9:24:18 PM  
+**Author:** mikhael  
+**Published:** 12/17/2026, 10:59:46 PM  
 **Categories:** -  
 
-Article URL: https://github.com/michael-sumner/remove-googsrc-ai-uk-chrome-extension Comments URL: https://news.ycombinator.com/item?id=50942968 Points: 1 # Comments: 1
+Article URL: https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html Comments URL: https://news.ycombinator.com/item?id=50944255 Points: 8 # Comments: 3
 
-📖 [Read original article](https://github.com/michael-sumner/remove-googsrc-ai-uk-chrome-extension)
-
----
-
-## 7. Justice Department Hit in AI-Powered Cyberattack Wave
-
-**Author:** rammy1234  
-**Published:** 12/17/2026, 8:51:20 PM  
-**Categories:** -  
-
-Article URL: https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/ Comments URL: https://news.ycombinator.com/item?id=50942498 Points: 2 # Comments: 0
-
-📖 [Read original article](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/)
+📖 [Read original article](https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html)
 
 ---
 
-## 8. AI 10x in 2027
+## 7. Checkpoint Forensics 2: Blackwell Clusters, Disguised B300s, 6 Chinese AI Labs
 
 **Author:** gmays  
-**Published:** 12/17/2026, 8:46:20 PM  
+**Published:** 12/17/2026, 10:41:26 PM  
 **Categories:** -  
 
-Article URL: https://blog.eladgil.com/p/ai-10x-in-2027 Comments URL: https://news.ycombinator.com/item?id=50942409 Points: 2 # Comments: 0
+Article URL: https://unemploymentlabs.com/checkpoint-forensics-2 Comments URL: https://news.ycombinator.com/item?id=50944030 Points: 2 # Comments: 0
 
-📖 [Read original article](https://blog.eladgil.com/p/ai-10x-in-2027)
-
----
-
-## 9. Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales
-
-**Author:** manveerc  
-**Published:** 12/17/2026, 8:44:01 PM  
-**Categories:** -  
-
-Article URL: https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57 Comments URL: https://news.ycombinator.com/item?id=50942384 Points: 1 # Comments: 0
-
-📖 [Read original article](https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57)
-
----
-
-## 10. Could There Be Just Six Months Before the AI Takeover Begins?
-
-**Author:** aghuang  
-**Published:** 12/17/2026, 8:18:32 PM  
-**Categories:** -  
-
-Article URL: https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/ Comments URL: https://news.ycombinator.com/item?id=50941954 Points: 2 # Comments: 0
-
-📖 [Read original article](https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/)
-
----
-
-## 11. How AI can revolutionize historical research
-
-**Author:** bookofjoe  
-**Published:** 12/17/2026, 8:16:46 PM  
-**Categories:** -  
-
-Article URL: https://www.ggd.world/p/how-ai-can-revolutionize-historical Comments URL: https://news.ycombinator.com/item?id=50941923 Points: 1 # Comments: 0
-
-📖 [Read original article](https://www.ggd.world/p/how-ai-can-revolutionize-historical)
-
----
-
-## 12. AI can make you 1k ads, but not the connection to your customer
-
-**Author:** thimabi  
-**Published:** 12/17/2026, 7:56:56 PM  
-**Categories:** -  
-
-Article URL: https://twitter.com/ecombreaker/status/2133408846182060323 Comments URL: https://news.ycombinator.com/item?id=50941607 Points: 2 # Comments: 0
-
-📖 [Read original article](https://twitter.com/ecombreaker/status/2133408846182060323)
-
----
-
-## 13. Show HN: Mythra – Open-Source AI Production Studio Demo
-
-**Author:** anatomist8618  
-**Published:** 12/17/2026, 7:55:27 PM  
-**Categories:** -  
-
-Article URL: https://demo.mythra.tech/login Comments URL: https://news.ycombinator.com/item?id=50941588 Points: 1 # Comments: 6
-
-📖 [Read original article](https://demo.mythra.tech/login)
-
----
-
-## 14. Perplexity for Engineering – AI Coding Agents for Your Stack
-
-**Author:** qainsights  
-**Published:** 12/17/2026, 7:46:37 PM  
-**Categories:** -  
-
-Article URL: https://www.perplexity.ai/hub/solutions/engineering Comments URL: https://news.ycombinator.com/item?id=50941461 Points: 1 # Comments: 0
-
-📖 [Read original article](https://www.perplexity.ai/hub/solutions/engineering)
-
----
-
-## 15. What do Americans gain from frontier AI?
-
-**Author:** keeda  
-**Published:** 12/17/2026, 7:44:31 PM  
-**Categories:** -  
-
-Article URL: https://aibenefits.github.io/ Comments URL: https://news.ycombinator.com/item?id=50941427 Points: 3 # Comments: 0
-
-📖 [Read original article](https://aibenefits.github.io/)
-
----
-
-## 16. Shown HN: Quackle -- Let everyone text your AI assistant
-
-**Author:** OxfordCommand  
-**Published:** 12/17/2026, 7:42:18 PM  
-**Categories:** -  
-
-Article URL: https://quackle.io/ Comments URL: https://news.ycombinator.com/item?id=50941397 Points: 1 # Comments: 0
-
-📖 [Read original article](https://quackle.io/)
-
----
-
-## 17. Aces: Specializing Query Engines with AI Agents
-
-**Author:** gavinray  
-**Published:** 12/17/2026, 7:40:08 PM  
-**Categories:** -  
-
-Article URL: https://arxiv.org/abs/2612.26905 Comments URL: https://news.ycombinator.com/item?id=50941350 Points: 2 # Comments: 0
-
-📖 [Read original article](https://arxiv.org/abs/2612.26905)
-
----
-
-## 18. Does AI have a 3D printing problem?
-
-**Author:** thinkinganddata  
-**Published:** 12/17/2026, 7:25:51 PM  
-**Categories:** -  
-
-Article URL: https://thinkinganddata.substack.com/p/does-ai-have-a-3d-printing-problem Comments URL: https://news.ycombinator.com/item?id=50941148 Points: 2 # Comments: 0
-
-📖 [Read original article](https://thinkinganddata.substack.com/p/does-ai-have-a-3d-printing-problem)
-
----
-
-## 19. Ask HN: Is Anthropic the Paul Atreides of AI?
-
-**Author:** beu5a  
-**Published:** 12/17/2026, 7:19:18 PM  
-**Categories:** -  
-
-In Dune, Paul Atreides foresees a horrific future. He spends much of the story trying to avoid it, all while becoming the very reason it happens.I keep thinking about this whenever Anthropic releases a new model alongside a paper or an article explaining how dangerous it is. Comments URL: https://ne...
-
-📖 [Read original article](https://news.ycombinator.com/item?id=50941051)
-
----
-
-## 20. The day mathematics changed: the AI crisis [video]
-
-**Author:** ozirus  
-**Published:** 12/17/2026, 7:13:42 PM  
-**Categories:** -  
-
-Article URL: https://www.youtube.com/watch?v=gnOr9TbViPk Comments URL: https://news.ycombinator.com/item?id=50940970 Points: 2 # Comments: 0
-
-📖 [Read original article](https://www.youtube.com/watch?v=gnOr9TbViPk)
+📖 [Read original article](https://unemploymentlabs.com/checkpoint-forensics-2)
 
 ---
