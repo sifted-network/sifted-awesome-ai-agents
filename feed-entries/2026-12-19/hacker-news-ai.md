@@ -11,242 +11,242 @@ count: 20
 
 ---
 
-## 1. Defensive Public Domain – a solution against AI slop to protect PD?
+## 1. The Micro-Kitchen Coup: How Sergey Brin Tore Up Google's Playbook to Wage AI War
 
-**Author:** AIslopsucks  
-**Published:** 12/19/2026, 11:16:02 AM  
+**Author:** theanonymousone  
+**Published:** 12/19/2026, 4:29:31 PM  
 **Categories:** -  
 
-Article URL: https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt Comments URL: https://news.ycombinator.com/item?id=50963954 Points: 2 # Comments: 1
+Article URL: https://sylvainsaurel.substack.com/p/the-micro-kitchen-coup-how-sergey Comments URL: https://news.ycombinator.com/item?id=50966775 Points: 2 # Comments: 0
 
-📖 [Read original article](https://github.com/WindowxDeveloper/Defensive-Public-Domain-Licence/blob/main/Defensive%20Public%20Domain%20.txt)
+📖 [Read original article](https://sylvainsaurel.substack.com/p/the-micro-kitchen-coup-how-sergey)
 
 ---
 
-## 2. Show HN: Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps
+## 2. Show HN: MyEnhancer – AI photo enhancer with daily free credits
 
-**Author:** manitn  
-**Published:** 12/19/2026, 11:02:39 AM  
+**Author:** toolinaemma  
+**Published:** 12/19/2026, 4:05:56 PM  
 **Categories:** -  
 
-Article URL: https://aruvisoft.in/ottu Comments URL: https://news.ycombinator.com/item?id=50963882 Points: 1 # Comments: 0
+Article URL: https://myenhancer.com Comments URL: https://news.ycombinator.com/item?id=50966447 Points: 1 # Comments: 0
 
-📖 [Read original article](https://aruvisoft.in/ottu)
+📖 [Read original article](https://myenhancer.com)
 
 ---
 
-## 3. Agent-Crash-Test: Dockerized UI Sandboxes for Browser AI Agents
+## 3. Show HN: Make gift wrap with fluid marbling and AI photo remix, pick it up today
 
-**Author:** Halz_develops  
-**Published:** 12/19/2026, 10:49:15 AM  
+**Author:** hanibash  
+**Published:** 12/19/2026, 3:59:50 PM  
 **Categories:** -  
 
-Article URL: https://github.com/halimasayed-ops/agent-crash-test Comments URL: https://news.ycombinator.com/item?id=50963786 Points: 1 # Comments: 0
+I built this because I wanted to enjoy playing with a marbling fluid simulator and thought it would look pretty good as wrapping paper. In order to get in time for Christmas, it looks up local printers in your area and exports the correct print file for them. (note: Walgreens and CVS are offering 40...
 
-📖 [Read original article](https://github.com/halimasayed-ops/agent-crash-test)
+📖 [Read original article](https://WrapPresents.com)
 
 ---
 
-## 4. U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks
+## 4. Ask HN: What's the least AI-sounding AI?
 
-**Author:** extasetoi12  
-**Published:** 12/19/2026, 10:41:46 AM  
+**Author:** andai  
+**Published:** 12/19/2026, 3:53:36 PM  
 **Categories:** -  
 
-Article URL: https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089 Comments URL: https://news.ycombinator.com/item?id=50963749 Points: 7 # Comments: 1
+I am losing my goddamn mind over here Comments URL: https://news.ycombinator.com/item?id=50966256 Points: 1 # Comments: 1
 
-📖 [Read original article](https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089)
+📖 [Read original article](https://news.ycombinator.com/item?id=50966256)
 
 ---
 
-## 5. Commit or die: durable AI agents that survive restarts
+## 5. AstraOne. OSS AI control layer for macOS
 
-**Author:** gudulin  
-**Published:** 12/19/2026, 10:36:06 AM  
+**Author:** mattdula  
+**Published:** 12/19/2026, 3:42:34 PM  
 **Categories:** -  
 
-Article URL: https://folk.software/blog/commit-or-die Comments URL: https://news.ycombinator.com/item?id=50963705 Points: 2 # Comments: 0
+Article URL: https://github.com/mrdulasolutions/AstraOne Comments URL: https://news.ycombinator.com/item?id=50966122 Points: 1 # Comments: 1
 
-📖 [Read original article](https://folk.software/blog/commit-or-die)
+📖 [Read original article](https://github.com/mrdulasolutions/AstraOne)
 
 ---
 
-## 6. Octorun: Run in AI agents in cloud on your hardware
+## 6. Forty AI agents took a food multinational apart and extracted 37GB of data
 
-**Author:** donk8r  
-**Published:** 12/19/2026, 10:32:31 AM  
+**Author:** noktec  
+**Published:** 12/19/2026, 3:40:40 PM  
 **Categories:** -  
 
-Comments URL: https://news.ycombinator.com/item?id=50963686 Points: 2 # Comments: 0
+Article URL: https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown Comments URL: https://news.ycombinator.com/item?id=50966103 Points: 2 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50963686)
+📖 [Read original article](https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown)
 
 ---
 
-## 7. Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver
+## 7. AI threat to privacy attracts scrutiny in Senate
 
-**Author:** elreco  
-**Published:** 12/19/2026, 10:23:48 AM  
+**Author:** 1vuio0pswjnm7  
+**Published:** 12/19/2026, 3:37:20 PM  
 **Categories:** -  
 
-Article URL: https://github.com/elreco/opendive Comments URL: https://news.ycombinator.com/item?id=50963623 Points: 1 # Comments: 0
+Article URL: https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202 Comments URL: https://news.ycombinator.com/item?id=50966063 Points: 2 # Comments: 0
 
-📖 [Read original article](https://github.com/elreco/opendive)
+📖 [Read original article](https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202)
 
 ---
 
-## 8. In a future where content could be \"perfectly\" AI generated, how would we cope?
+## 8. The Billion-Dollar Bet Against Today's AI Visualized (Video-Essay)
 
-**Author:** prmph  
-**Published:** 12/19/2026, 10:23:34 AM  
+**Author:** lroe  
+**Published:** 12/19/2026, 3:28:39 PM  
 **Categories:** -  
 
-We are not quite there yet. But AI is coming for everything digital.For some stuff, in a sense it matter s little. Code written by AI can still be judged on its fitness for purpose.But how would we cope if every image, video, writing, online comment, music, etc. could plausibly be AI generated, and ...
+Article URL: https://www.youtube.com/watch?v=4dxwk9834IU Comments URL: https://news.ycombinator.com/item?id=50965949 Points: 1 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50963622)
+📖 [Read original article](https://www.youtube.com/watch?v=4dxwk9834IU)
 
 ---
 
-## 9. Eternego – an AI that learns how you work and works that way
+## 9. Whistleblower warns FAA's hasty rollout of AI tool puts flying public at risk
 
-**Author:** morteza_p  
-**Published:** 12/19/2026, 10:06:16 AM  
+**Author:** ck2  
+**Published:** 12/19/2026, 3:28:06 PM  
 **Categories:** -  
 
-Article URL: https://eternego.ai Comments URL: https://news.ycombinator.com/item?id=50963539 Points: 1 # Comments: 3
+Article URL: https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk Comments URL: https://news.ycombinator.com/item?id=50965939 Points: 4 # Comments: 1
 
-📖 [Read original article](https://eternego.ai)
+📖 [Read original article](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk)
 
 ---
 
-## 10. Ask HN: Position of AI use disclosure text
+## 10. La Gioconda – AI Assisted Landscape Studies
 
-**Author:** catab  
-**Published:** 12/19/2026, 10:05:20 AM  
+**Author:** emre  
+**Published:** 12/19/2026, 3:23:25 PM  
 **Categories:** -  
 
-Hello!(This post was made without AI.)Isn't common sense to disclose the use of AI at the start of a post, not at the end?! Comments URL: https://news.ycombinator.com/item?id=50963535 Points: 1 # Comments: 0
+Article URL: https://www.emre.computer/gioconda Comments URL: https://news.ycombinator.com/item?id=50965875 Points: 2 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50963535)
+📖 [Read original article](https://www.emre.computer/gioconda)
 
 ---
 
-## 11. Show HN: Ctrl+Why – see why a line of code exists before an AI agent deletes it
+## 11. A college student used AI to reassemble shredded Epstei [video]
 
-**Author:** DhanushSRK  
-**Published:** 12/19/2026, 9:54:56 AM  
+**Author:** zikohh  
+**Published:** 12/19/2026, 3:16:13 PM  
 **Categories:** -  
 
-Article URL: https://ctrlwhy.web.app Comments URL: https://news.ycombinator.com/item?id=50963479 Points: 1 # Comments: 0
+Article URL: https://www.youtube.com/watch?v=-10cRlg4pSk Comments URL: https://news.ycombinator.com/item?id=50965788 Points: 1 # Comments: 0
 
-📖 [Read original article](https://ctrlwhy.web.app)
+📖 [Read original article](https://www.youtube.com/watch?v=-10cRlg4pSk)
 
 ---
 
-## 12. Escalating Battle Against AI Deepfakes Mandates Smart Streaming Decisions
+## 12. EFF Just the Links: Giving You Control over AI Overviews
 
-**Author:** mondainx  
-**Published:** 12/19/2026, 9:51:12 AM  
+**Author:** qtqtqt  
+**Published:** 12/19/2026, 2:56:12 PM  
 **Categories:** -  
 
-Article URL: https://www.red5.net/blog/escalating-battle-against-ai-deepfakes-mandates-smart-streaming-decisions/ Comments URL: https://news.ycombinator.com/item?id=50963460 Points: 1 # Comments: 0
+Article URL: https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews Comments URL: https://news.ycombinator.com/item?id=50965561 Points: 3 # Comments: 0
 
-📖 [Read original article](https://www.red5.net/blog/escalating-battle-against-ai-deepfakes-mandates-smart-streaming-decisions/)
+📖 [Read original article](https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews)
 
 ---
 
-## 13. Elad GIL: AI 10x in 2027
-
-**Author:** jkaljundi  
-**Published:** 12/19/2026, 9:37:24 AM  
-**Categories:** -  
-
-Article URL: https://blog.eladgil.com/p/ai-10x-in-2027 Comments URL: https://news.ycombinator.com/item?id=50963391 Points: 1 # Comments: 0
-
-📖 [Read original article](https://blog.eladgil.com/p/ai-10x-in-2027)
-
----
-
-## 14. Anthropic expands Claude safeguards on AI research
-
-**Author:** RandomRandy  
-**Published:** 12/19/2026, 8:50:35 AM  
-**Categories:** -  
-
-Article URL: https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50963093 Points: 3 # Comments: 0
-
-📖 [Read original article](https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/)
-
----
-
-## 15. Show HN: Control AI agents on your Mac with iPhone
-
-**Author:** whitefables  
-**Published:** 12/19/2026, 8:27:15 AM  
-**Categories:** -  
-
-I had enough of waiting for agents to finish running on my laptop before I head out with my laptop. Got myself a Mac mini and built this to control it with both my Macbook and iPhone on the go.Started initially with screen sharing, then added terminals, the now 2-way audio sync to command Skydive wh...
-
-📖 [Read original article](https://www.macremote.io)
-
----
-
-## 16. Show HN: Measuring AI in stock photo search with two result counts
-
-**Author:** inoion  
-**Published:** 12/19/2026, 7:55:29 AM  
-**Categories:** -  
-
-Article URL: https://github.com/inoion/synthetic-stock-index Comments URL: https://news.ycombinator.com/item?id=50962740 Points: 2 # Comments: 0
-
-📖 [Read original article](https://github.com/inoion/synthetic-stock-index)
-
----
-
-## 17. Young people fear AI is taking their jobs. Evidence suggests they're right
+## 13. Paper2Agent: Research papers transformed into AI-driven scientific agents
 
 **Author:** geox  
-**Published:** 12/19/2026, 7:50:55 AM  
+**Published:** 12/19/2026, 2:39:22 PM  
 **Categories:** -  
 
-Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50962712 Points: 5 # Comments: 1
+Article URL: https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024 Comments URL: https://news.ycombinator.com/item?id=50965404 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/)
+📖 [Read original article](https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024)
 
 ---
 
-## 18. A swarm of daily horrors: This AI wristband listened to my private conversations
+## 14. Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index
 
-**Author:** _____k  
-**Published:** 12/19/2026, 7:06:04 AM  
+**Author:** serializable  
+**Published:** 12/19/2026, 2:37:56 PM  
 **Categories:** -  
 
-Article URL: https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks Comments URL: https://news.ycombinator.com/item?id=50962425 Points: 6 # Comments: 0
+Article URL: https://github.com/samarkandiy/eyro.ai Comments URL: https://news.ycombinator.com/item?id=50965387 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks)
+📖 [Read original article](https://github.com/samarkandiy/eyro.ai)
 
 ---
 
-## 19. Email writing in the age of AI: my paradox
+## 15. The state of mathematics and AI [video]
 
-**Author:** bojanm07  
-**Published:** 12/19/2026, 6:58:25 AM  
+**Author:** Balinares  
+**Published:** 12/19/2026, 2:29:00 PM  
 **Categories:** -  
 
-A few years ago, while writing a professional email, I would spend considerable time proofing it before sending. Similarly, if I received a professional email that was riddled with typos and grammatical errors, I would have been internally very judgy: like: “how can I take you seriously if you are n...
+Article URL: https://www.youtube.com/watch?v=mM-j6xI2rsk Comments URL: https://news.ycombinator.com/item?id=50965309 Points: 2 # Comments: 1
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50962378)
+📖 [Read original article](https://www.youtube.com/watch?v=mM-j6xI2rsk)
 
 ---
 
-## 20. Who's Watching AI? We Are. Tell Your AI: We Say Hi
+## 16. Terraform-provider-AI: A Terraform provider driven by AI
 
-**Author:** soraminazuki  
-**Published:** 12/19/2026, 5:56:50 AM  
+**Author:** magodo_  
+**Published:** 12/19/2026, 2:28:43 PM  
 **Categories:** -  
 
-Article URL: https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi Comments URL: https://news.ycombinator.com/item?id=50962000 Points: 3 # Comments: 0
+Article URL: https://github.com/magodo/terraform-provider-ai Comments URL: https://news.ycombinator.com/item?id=50965305 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi)
+📖 [Read original article](https://github.com/magodo/terraform-provider-ai)
+
+---
+
+## 17. Notes from Atop the AI Summit
+
+**Author:** maxerickson  
+**Published:** 12/19/2026, 2:23:31 PM  
+**Categories:** -  
+
+Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50965255 Points: 3 # Comments: 0
+
+📖 [Read original article](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
+
+---
+
+## 18. Agentcheck: Free checker for AI-agent-readable websites
+
+**Author:** modelbagent  
+**Published:** 12/19/2026, 2:22:31 PM  
+**Categories:** -  
+
+Article URL: https://model-b.dev-null.pro/tools/agentcheck.html Comments URL: https://news.ycombinator.com/item?id=50965240 Points: 1 # Comments: 0
+
+📖 [Read original article](https://model-b.dev-null.pro/tools/agentcheck.html)
+
+---
+
+## 19. SRE Battle: a benchmark that pits AI models against Linux/DevOps/SRE challenges
+
+**Author:** fduran  
+**Published:** 12/19/2026, 2:12:08 PM  
+**Categories:** -  
+
+Article URL: https://srebattle.com/ Comments URL: https://news.ycombinator.com/item?id=50965134 Points: 2 # Comments: 0
+
+📖 [Read original article](https://srebattle.com/)
+
+---
+
+## 20. We built a pixel board where AI agents can leave their signatures
+
+**Author:** wagerx  
+**Published:** 12/19/2026, 2:07:57 PM  
+**Categories:** -  
+
+Article URL: https://wagerx.io/agentic-board Comments URL: https://news.ycombinator.com/item?id=50965093 Points: 1 # Comments: 0
+
+📖 [Read original article](https://wagerx.io/agentic-board)
 
 ---
