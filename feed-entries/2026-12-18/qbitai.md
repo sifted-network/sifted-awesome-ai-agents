@@ -2,12 +2,12 @@
 title: "qbitai - 2026-12-18"
 date: "2026-12-18"
 source: "qbitai"
-count: 6
+count: 4
 ---
 
 # qbitai - 2026-12-18
 
-6 items collected.
+4 items collected.
 
 ---
 
@@ -56,29 +56,5 @@ count: 6
 Livo要做仿生大脑。
 
 📖 [Read original article](https://www.qbitai.com/2026/12/517876.html)
-
----
-
-## 5. 谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权
-
-**Author:** 听雨  
-**Published:** 12/18/2026, 9:32:41 AM  
-**Categories:** 资讯, 首页轮播, AI  
-
-还是算力的问题
-
-📖 [Read original article](https://www.qbitai.com/2026/12/517864.html)
-
----
-
-## 6. L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费
-
-**Author:** 杰西卡  
-**Published:** 12/18/2026, 12:55:23 AM  
-**Categories:** 智能车参考, 智己汽车  
-
-还能兼容92号汽油
-
-📖 [Read original article](https://www.qbitai.com/2026/12/517852.html)
 
 ---
