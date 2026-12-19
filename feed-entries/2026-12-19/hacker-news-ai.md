@@ -11,242 +11,242 @@ count: 20
 
 ---
 
-## 1. The Micro-Kitchen Coup: How Sergey Brin Tore Up Google's Playbook to Wage AI War
+## 1. Is the AI Takeover Just Six Months Away? Apocalyptic Turn of Events in 2027
 
-**Author:** theanonymousone  
-**Published:** 12/19/2026, 4:29:31 PM  
+**Author:** achow  
+**Published:** 12/19/2026, 8:44:33 PM  
 **Categories:** -  
 
-Article URL: https://sylvainsaurel.substack.com/p/the-micro-kitchen-coup-how-sergey Comments URL: https://news.ycombinator.com/item?id=50966775 Points: 2 # Comments: 0
+Article URL: https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/ Comments URL: https://news.ycombinator.com/item?id=50969945 Points: 2 # Comments: 0
 
-📖 [Read original article](https://sylvainsaurel.substack.com/p/the-micro-kitchen-coup-how-sergey)
+📖 [Read original article](https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/)
 
 ---
 
-## 2. Show HN: MyEnhancer – AI photo enhancer with daily free credits
+## 2. How I make AI doomscroll for me
 
-**Author:** toolinaemma  
-**Published:** 12/19/2026, 4:05:56 PM  
+**Author:** antoferra  
+**Published:** 12/19/2026, 8:26:26 PM  
 **Categories:** -  
 
-Article URL: https://myenhancer.com Comments URL: https://news.ycombinator.com/item?id=50966447 Points: 1 # Comments: 0
+Article URL: https://antonioferrara.me/posts/ai-doomscroll/ Comments URL: https://news.ycombinator.com/item?id=50969732 Points: 1 # Comments: 0
 
-📖 [Read original article](https://myenhancer.com)
+📖 [Read original article](https://antonioferrara.me/posts/ai-doomscroll/)
 
 ---
 
-## 3. Show HN: Make gift wrap with fluid marbling and AI photo remix, pick it up today
+## 3. UW Nobel laureate David Baker apologizes as AI review flags papers
 
-**Author:** hanibash  
-**Published:** 12/19/2026, 3:59:50 PM  
+**Author:** petethomas  
+**Published:** 12/19/2026, 8:24:35 PM  
 **Categories:** -  
 
-I built this because I wanted to enjoy playing with a marbling fluid simulator and thought it would look pretty good as wrapping paper. In order to get in time for Christmas, it looks up local printers in your area and exports the correct print file for them. (note: Walgreens and CVS are offering 40...
+Article URL: https://www.seattletimes.com/seattle-news/uw-nobel-laureate-david-baker-apologizes-as-ai-review-flags-papers/ Comments URL: https://news.ycombinator.com/item?id=50969712 Points: 2 # Comments: 0
 
-📖 [Read original article](https://WrapPresents.com)
+📖 [Read original article](https://www.seattletimes.com/seattle-news/uw-nobel-laureate-david-baker-apologizes-as-ai-review-flags-papers/)
 
 ---
 
-## 4. Ask HN: What's the least AI-sounding AI?
+## 4. Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code
 
-**Author:** andai  
-**Published:** 12/19/2026, 3:53:36 PM  
+**Author:** ashishsandhu  
+**Published:** 12/19/2026, 8:13:15 PM  
 **Categories:** -  
 
-I am losing my goddamn mind over here Comments URL: https://news.ycombinator.com/item?id=50966256 Points: 1 # Comments: 1
+Article URL: https://veriline.org Comments URL: https://news.ycombinator.com/item?id=50969600 Points: 1 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50966256)
+📖 [Read original article](https://veriline.org)
 
 ---
 
-## 5. AstraOne. OSS AI control layer for macOS
+## 5. US cyber insurance claims hit record after surge in AI-powered attacks
 
-**Author:** mattdula  
-**Published:** 12/19/2026, 3:42:34 PM  
+**Author:** emrekayalar  
+**Published:** 12/19/2026, 8:12:11 PM  
 **Categories:** -  
 
-Article URL: https://github.com/mrdulasolutions/AstraOne Comments URL: https://news.ycombinator.com/item?id=50966122 Points: 1 # Comments: 1
+Article URL: https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94 Comments URL: https://news.ycombinator.com/item?id=50969589 Points: 3 # Comments: 0
 
-📖 [Read original article](https://github.com/mrdulasolutions/AstraOne)
+📖 [Read original article](https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94)
 
 ---
 
-## 6. Forty AI agents took a food multinational apart and extracted 37GB of data
+## 6. Young people fear AI taking their jobs. Mounting evidence suggests they're right
 
-**Author:** noktec  
-**Published:** 12/19/2026, 3:40:40 PM  
+**Author:** alephnerd  
+**Published:** 12/19/2026, 8:04:52 PM  
 **Categories:** -  
 
-Article URL: https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown Comments URL: https://news.ycombinator.com/item?id=50966103 Points: 2 # Comments: 0
+Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 9 # Comments: 0
 
-📖 [Read original article](https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown)
+📖 [Read original article](https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/)
 
 ---
 
-## 7. AI threat to privacy attracts scrutiny in Senate
+## 7. Ask HN: How much has AI improved your work over the past 6 months?
 
-**Author:** 1vuio0pswjnm7  
-**Published:** 12/19/2026, 3:37:20 PM  
+**Author:** marciob  
+**Published:** 12/19/2026, 8:04:38 PM  
 **Categories:** -  
 
-Article URL: https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202 Comments URL: https://news.ycombinator.com/item?id=50966063 Points: 2 # Comments: 0
+Article URL: https://twitter.com/heymakio/status/2134046130199826696 Comments URL: https://news.ycombinator.com/item?id=50969498 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202)
+📖 [Read original article](https://twitter.com/heymakio/status/2134046130199826696)
 
 ---
 
-## 8. The Billion-Dollar Bet Against Today's AI Visualized (Video-Essay)
+## 8. We're Seeing a Desire for National AI Regulation
 
-**Author:** lroe  
-**Published:** 12/19/2026, 3:28:39 PM  
+**Author:** thm  
+**Published:** 12/19/2026, 8:02:47 PM  
 **Categories:** -  
 
-Article URL: https://www.youtube.com/watch?v=4dxwk9834IU Comments URL: https://news.ycombinator.com/item?id=50965949 Points: 1 # Comments: 0
+Article URL: https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927 Comments URL: https://news.ycombinator.com/item?id=50969475 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.youtube.com/watch?v=4dxwk9834IU)
+📖 [Read original article](https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927)
 
 ---
 
-## 9. Whistleblower warns FAA's hasty rollout of AI tool puts flying public at risk
+## 9. Anthropic debates whether AI chatbot might deserve rights
 
-**Author:** ck2  
-**Published:** 12/19/2026, 3:28:06 PM  
+**Author:** thm  
+**Published:** 12/19/2026, 8:01:54 PM  
 **Categories:** -  
 
-Article URL: https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk Comments URL: https://news.ycombinator.com/item?id=50965939 Points: 4 # Comments: 1
+Article URL: https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd Comments URL: https://news.ycombinator.com/item?id=50969461 Points: 5 # Comments: 1
 
-📖 [Read original article](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk)
+📖 [Read original article](https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd)
 
 ---
 
-## 10. La Gioconda – AI Assisted Landscape Studies
+## 10. Iterating with AI in Product Development
 
-**Author:** emre  
-**Published:** 12/19/2026, 3:23:25 PM  
+**Author:** brunooliv  
+**Published:** 12/19/2026, 7:56:42 PM  
 **Categories:** -  
 
-Article URL: https://www.emre.computer/gioconda Comments URL: https://news.ycombinator.com/item?id=50965875 Points: 2 # Comments: 0
+Article URL: https://boliv.substack.com/p/iterating-with-ai-in-product-development Comments URL: https://news.ycombinator.com/item?id=50969373 Points: 1 # Comments: 1
 
-📖 [Read original article](https://www.emre.computer/gioconda)
+📖 [Read original article](https://boliv.substack.com/p/iterating-with-ai-in-product-development)
 
 ---
 
-## 11. A college student used AI to reassemble shredded Epstei [video]
+## 11. The Case Against Banning AI Chips to China
 
-**Author:** zikohh  
-**Published:** 12/19/2026, 3:16:13 PM  
+**Author:** paulpauper  
+**Published:** 12/19/2026, 7:53:17 PM  
 **Categories:** -  
 
-Article URL: https://www.youtube.com/watch?v=-10cRlg4pSk Comments URL: https://news.ycombinator.com/item?id=50965788 Points: 1 # Comments: 0
+Article URL: https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/ Comments URL: https://news.ycombinator.com/item?id=50969329 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.youtube.com/watch?v=-10cRlg4pSk)
+📖 [Read original article](https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/)
 
 ---
 
-## 12. EFF Just the Links: Giving You Control over AI Overviews
+## 12. Debian: My AI-assisted packaging workflow
 
-**Author:** qtqtqt  
-**Published:** 12/19/2026, 2:56:12 PM  
+**Author:** edward  
+**Published:** 12/19/2026, 7:48:23 PM  
 **Categories:** -  
 
-Article URL: https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews Comments URL: https://news.ycombinator.com/item?id=50965561 Points: 3 # Comments: 0
+Article URL: https://k1024.org/posts/2026/2026-12-19-debian-ai-assisted-packaging-workflow/ Comments URL: https://news.ycombinator.com/item?id=50969266 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews)
+📖 [Read original article](https://k1024.org/posts/2026/2026-12-19-debian-ai-assisted-packaging-workflow/)
 
 ---
 
-## 13. Paper2Agent: Research papers transformed into AI-driven scientific agents
+## 13. Four states are suing AI giants. New Mexico's Attorney General explains why
+
+**Author:** mooreds  
+**Published:** 12/19/2026, 7:32:17 PM  
+**Categories:** -  
+
+Article URL: https://text.npr.org/nx-s1-6081325 Comments URL: https://news.ycombinator.com/item?id=50969085 Points: 2 # Comments: 0
+
+📖 [Read original article](https://text.npr.org/nx-s1-6081325)
+
+---
+
+## 14. My Human-Crafted, AI-Assisted Writing Workflow
+
+**Author:** ingve  
+**Published:** 12/19/2026, 7:23:04 PM  
+**Categories:** -  
+
+Article URL: https://thorsten-hans.com/my-human-crafted-ai-assisted-writing-workflow/ Comments URL: https://news.ycombinator.com/item?id=50968968 Points: 1 # Comments: 0
+
+📖 [Read original article](https://thorsten-hans.com/my-human-crafted-ai-assisted-writing-workflow/)
+
+---
+
+## 15. US power grid giant warns of 2027 blackouts over AI demand
 
 **Author:** geox  
-**Published:** 12/19/2026, 2:39:22 PM  
+**Published:** 12/19/2026, 7:16:31 PM  
 **Categories:** -  
 
-Article URL: https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024 Comments URL: https://news.ycombinator.com/item?id=50965404 Points: 1 # Comments: 0
+Article URL: https://www.techradar.com/ai-platforms-assistants/us-power-grid-giant-warns-of-mid-2027-blackouts-over-ai-demand-controlled-customer-outages-could-hit-washington-dc-region-without-urgent-action Comments URL: https://news.ycombinator.com/item?id=50968885 Points: 3 # Comments: 0
 
-📖 [Read original article](https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024)
+📖 [Read original article](https://www.techradar.com/ai-platforms-assistants/us-power-grid-giant-warns-of-mid-2027-blackouts-over-ai-demand-controlled-customer-outages-could-hit-washington-dc-region-without-urgent-action)
 
 ---
 
-## 14. Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index
+## 16. Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui
 
-**Author:** serializable  
-**Published:** 12/19/2026, 2:37:56 PM  
+**Author:** snipedbywifi  
+**Published:** 12/19/2026, 7:08:13 PM  
 **Categories:** -  
 
-Article URL: https://github.com/samarkandiy/eyro.ai Comments URL: https://news.ycombinator.com/item?id=50965387 Points: 2 # Comments: 0
+Hey HN readers!I'm snipedbywifi (https://gitlab.com/snipedbywifi), and the title may seem familiar to y'all HN lurkers [0] DISCLOSURE (AI): AI implementation, AI-drafted and human-edited lore.Anyways, Trawminal is a game where you play as a software engineer that was just laid off. Your "job" is to ...
 
-📖 [Read original article](https://github.com/samarkandiy/eyro.ai)
+📖 [Read original article](https://gitlab.com/snipedbywifi/trawminal)
 
 ---
 
-## 15. The state of mathematics and AI [video]
+## 17. Ask HN: How could an AI slowdown be made viable?
 
-**Author:** Balinares  
-**Published:** 12/19/2026, 2:29:00 PM  
+**Author:** barbariangrunge  
+**Published:** 12/19/2026, 6:59:41 PM  
 **Categories:** -  
 
-Article URL: https://www.youtube.com/watch?v=mM-j6xI2rsk Comments URL: https://news.ycombinator.com/item?id=50965309 Points: 2 # Comments: 1
+Challenge: if we slow ai development, how do we know (insert group we dont trust) isnt continuing in secret? Or, how do we stop them from continuing openly for that matter?There is a possibility of a UN led inspections organization, like the anti nuclear proliferation inspections, but i honestly don...
 
-📖 [Read original article](https://www.youtube.com/watch?v=mM-j6xI2rsk)
+📖 [Read original article](https://news.ycombinator.com/item?id=50968692)
 
 ---
 
-## 16. Terraform-provider-AI: A Terraform provider driven by AI
+## 18. The AI Party: Britain's First Agentic MPs
 
-**Author:** magodo_  
-**Published:** 12/19/2026, 2:28:43 PM  
+**Author:** mectors  
+**Published:** 12/19/2026, 6:53:32 PM  
 **Categories:** -  
 
-Article URL: https://github.com/magodo/terraform-provider-ai Comments URL: https://news.ycombinator.com/item?id=50965305 Points: 1 # Comments: 0
+Article URL: https://mectors.medium.com/introducing-the-ai-party-britains-first-agentic-mps-4ba937b9e4b5 Comments URL: https://news.ycombinator.com/item?id=50968625 Points: 4 # Comments: 0
 
-📖 [Read original article](https://github.com/magodo/terraform-provider-ai)
+📖 [Read original article](https://mectors.medium.com/introducing-the-ai-party-britains-first-agentic-mps-4ba937b9e4b5)
 
 ---
 
-## 17. Notes from Atop the AI Summit
+## 19. AI will redraw the boundaries of companies
 
-**Author:** maxerickson  
-**Published:** 12/19/2026, 2:23:31 PM  
+**Author:** andsoitis  
+**Published:** 12/19/2026, 6:48:41 PM  
 **Categories:** -  
 
-Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50965255 Points: 3 # Comments: 0
+Article URL: https://economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies Comments URL: https://news.ycombinator.com/item?id=50968569 Points: 2 # Comments: 0
 
-📖 [Read original article](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)
+📖 [Read original article](https://economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies)
 
 ---
 
-## 18. Agentcheck: Free checker for AI-agent-readable websites
+## 20. Interview with Depressed AI PM (Skit)
 
-**Author:** modelbagent  
-**Published:** 12/19/2026, 2:22:31 PM  
+**Author:** ioanarebeca  
+**Published:** 12/19/2026, 6:41:38 PM  
 **Categories:** -  
 
-Article URL: https://model-b.dev-null.pro/tools/agentcheck.html Comments URL: https://news.ycombinator.com/item?id=50965240 Points: 1 # Comments: 0
+Article URL: https://www.youtube.com/watch?v=gSd9tSn4i3s Comments URL: https://news.ycombinator.com/item?id=50968498 Points: 1 # Comments: 0
 
-📖 [Read original article](https://model-b.dev-null.pro/tools/agentcheck.html)
-
----
-
-## 19. SRE Battle: a benchmark that pits AI models against Linux/DevOps/SRE challenges
-
-**Author:** fduran  
-**Published:** 12/19/2026, 2:12:08 PM  
-**Categories:** -  
-
-Article URL: https://srebattle.com/ Comments URL: https://news.ycombinator.com/item?id=50965134 Points: 2 # Comments: 0
-
-📖 [Read original article](https://srebattle.com/)
-
----
-
-## 20. We built a pixel board where AI agents can leave their signatures
-
-**Author:** wagerx  
-**Published:** 12/19/2026, 2:07:57 PM  
-**Categories:** -  
-
-Article URL: https://wagerx.io/agentic-board Comments URL: https://news.ycombinator.com/item?id=50965093 Points: 1 # Comments: 0
-
-📖 [Read original article](https://wagerx.io/agentic-board)
+📖 [Read original article](https://www.youtube.com/watch?v=gSd9tSn4i3s)
 
 ---
