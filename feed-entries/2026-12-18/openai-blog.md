@@ -2,12 +2,12 @@
 title: "OpenAI Blog - 2026-12-18"
 date: "2026-12-18"
 source: "OpenAI Blog"
-count: 4
+count: 7
 ---
 
 # OpenAI Blog - 2026-12-18
 
-4 items collected.
+7 items collected.
 
 ---
 
@@ -47,7 +47,31 @@ GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see 
 
 ---
 
-## 4. Market beyond your means
+## 4. How a small wealth firm puts ChatGPT, Codex, and dots to work
+
+**Author:** -  
+**Published:** 12/18/2026, 12:00:00 AM  
+**Categories:** -  
+
+Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.
+
+📖 [Read original article](https://openai.com/business/customer-stories/abundance-wealth-counselors)
+
+---
+
+## 5. Qodo reviews code 1.5x as fast with 50% fewer tokens
+
+**Author:** -  
+**Published:** 12/18/2026, 12:00:00 AM  
+**Categories:** Startup  
+
+GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
+
+📖 [Read original article](https://openai.com/business/customer-stories/qodo)
+
+---
+
+## 6. Market beyond your means
 
 **Author:** -  
 **Published:** 12/18/2026, 12:00:00 AM  
@@ -56,5 +80,17 @@ GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see 
 Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 
 📖 [Read original article](https://openai.com/index/market-beyond-your-means)
+
+---
+
+## 7. From better models to faster inference with Etched
+
+**Author:** -  
+**Published:** 12/18/2026, 12:00:00 AM  
+**Categories:** -  
+
+OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
+
+📖 [Read original article](https://openai.com/index/faster-inference-with-etched)
 
 ---
