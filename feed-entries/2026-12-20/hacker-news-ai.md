@@ -2,167 +2,251 @@
 title: "Hacker News AI - 2026-12-20"
 date: "2026-12-20"
 source: "Hacker News AI"
-count: 13
+count: 20
 ---
 
 # Hacker News AI - 2026-12-20
 
-13 items collected.
+20 items collected.
 
 ---
 
-## 1. Show HN: AI Singularity Dashboard – A two-track CES bottleneck index
+## 1. Well-Organized AI Plot – Anthropic
 
-**Author:** dyzdyz010  
-**Published:** 12/20/2026, 3:28:44 AM  
+**Author:** dumindunuwan  
+**Published:** 12/20/2026, 11:39:36 AM  
 **Categories:** -  
 
-Article URL: https://dyz.io/en/singularity/ Comments URL: https://news.ycombinator.com/item?id=50973128 Points: 1 # Comments: 0
+Am I the only one who thinks Anthropic is making a dangerous move to worsen the situation and force the government to acquire it to clean up the mess? Well-organized AI Plot! Comments URL: https://news.ycombinator.com/item?id=50975815 Points: 1 # Comments: 0
 
-📖 [Read original article](https://dyz.io/en/singularity/)
+📖 [Read original article](https://news.ycombinator.com/item?id=50975815)
 
 ---
 
-## 2. Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits
+## 2. GOODY-2 The world's most responsible AI model
 
-**Author:** theRealestAEP  
-**Published:** 12/20/2026, 2:50:49 AM  
+**Author:** Bluestein  
+**Published:** 12/20/2026, 11:30:42 AM  
 **Categories:** -  
 
-Article URL: https://tokenppr.com/ Comments URL: https://news.ycombinator.com/item?id=50972917 Points: 1 # Comments: 0
+Article URL: https://www.goody2.ai/ Comments URL: https://news.ycombinator.com/item?id=50975742 Points: 1 # Comments: 1
 
-📖 [Read original article](https://tokenppr.com/)
+📖 [Read original article](https://www.goody2.ai/)
 
 ---
 
-## 3. Models' stances on AI debates depend on who's asking
+## 3. Ask HN: Is x.com currently a bubble of AI hype?
 
-**Author:** cma  
-**Published:** 12/20/2026, 2:15:09 AM  
+**Author:** Gooblebrai  
+**Published:** 12/20/2026, 11:19:03 AM  
 **Categories:** -  
 
-Article URL: https://sophronresearch.org/singularity-sycophancy/ Comments URL: https://news.ycombinator.com/item?id=50972684 Points: 2 # Comments: 0
+Comments URL: https://news.ycombinator.com/item?id=50975670 Points: 2 # Comments: 1
 
-📖 [Read original article](https://sophronresearch.org/singularity-sycophancy/)
+📖 [Read original article](https://news.ycombinator.com/item?id=50975670)
 
 ---
 
-## 4. Alibaba's HappyWan model drives AI revenue past growth target
+## 4. PromptLayer AI provider API keys exposed and abused
 
-**Author:** aleksivirtanen  
-**Published:** 12/20/2026, 1:28:24 AM  
+**Author:** jhogervorst  
+**Published:** 12/20/2026, 11:11:20 AM  
 **Categories:** -  
 
-Article URL: https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target Comments URL: https://news.ycombinator.com/item?id=50972396 Points: 1 # Comments: 0
+Yesterday I received an email from OpenAI that they had noticed suspicious activity on one of my API keys. This turned out to be a key that I used with PromptLayer in the past.A couple of hours later I received an email from PromptLayer about an incident. I'm sharing it below, as it seems that they ...
 
-📖 [Read original article](https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target)
+📖 [Read original article](https://news.ycombinator.com/item?id=50975620)
 
 ---
 
-## 5. AI observability vs. evals: Why you need both (with real examples)
+## 5. Doctors Fear AI Could Hurt Patients, but They're Still Training It
 
-**Author:** eigenBasis  
-**Published:** 12/20/2026, 1:26:10 AM  
+**Author:** DeepLogin  
+**Published:** 12/20/2026, 11:06:24 AM  
 **Categories:** -  
 
-Article URL: https://posthog.com/blog/ai-observability-vs-ai-evals Comments URL: https://news.ycombinator.com/item?id=50972380 Points: 3 # Comments: 0
+Article URL: https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients/ Comments URL: https://news.ycombinator.com/item?id=50975589 Points: 3 # Comments: 0
 
-📖 [Read original article](https://posthog.com/blog/ai-observability-vs-ai-evals)
+📖 [Read original article](https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients/)
 
 ---
 
-## 6. His exam results sparked suspicions of AI cheating then he was found dead
+## 6. A clinical psychiatrist's take on AI 'brain fry'
 
-**Author:** YeGoblynQueenne  
-**Published:** 12/20/2026, 1:07:34 AM  
+**Author:** 50kIters  
+**Published:** 12/20/2026, 10:53:56 AM  
 **Categories:** -  
 
-Article URL: https://www.bbc.co.uk/news/articles/cwgklldrp8lko Comments URL: https://news.ycombinator.com/item?id=50972253 Points: 3 # Comments: 0
+Article URL: https://www.unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry/ Comments URL: https://news.ycombinator.com/item?id=50975511 Points: 3 # Comments: 2
 
-📖 [Read original article](https://www.bbc.co.uk/news/articles/cwgklldrp8lko)
+📖 [Read original article](https://www.unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry/)
 
 ---
 
-## 7. Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft
+## 7. Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough
 
-**Author:** peter_d_sherman  
-**Published:** 12/20/2026, 1:03:22 AM  
+**Author:** Brajeshwar  
+**Published:** 12/20/2026, 10:34:49 AM  
 **Categories:** -  
 
-Article URL: https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community Comments URL: https://news.ycombinator.com/i...
+Article URL: https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca Comments URL: https://news.ycombinator.com/item?id=50975384 Points: 3 # Comments: 1
 
-📖 [Read original article](https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community)
+📖 [Read original article](https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca)
 
 ---
 
-## 8. Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded
+## 8. Rushing Toward the AI Wave
 
-**Author:** gnabgib  
-**Published:** 12/20/2026, 12:25:05 AM  
+**Author:** geniium  
+**Published:** 12/20/2026, 10:34:16 AM  
 **Categories:** -  
 
-Article URL: https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/ Comments URL: https://news.ycombinator.com/item?id=50971964 Points: 4 # Comments: 12
+Article URL: https://www.dewolff.co/journal/rushing-toward-the-ai-wave-2026-12-19-005b6f Comments URL: https://news.ycombinator.com/item?id=50975381 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/)
+📖 [Read original article](https://www.dewolff.co/journal/rushing-toward-the-ai-wave-2026-12-19-005b6f)
 
 ---
 
-## 9. Meta bringing in AI token budgets for employees as it tries to rein in costs
+## 9. After opening up (follow up on \"how and why AI affected my mental health\")
 
-**Author:** gnabgib  
-**Published:** 12/20/2026, 12:22:49 AM  
+**Author:** agateau  
+**Published:** 12/20/2026, 10:32:08 AM  
 **Categories:** -  
 
-Article URL: https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs Comments URL: https://news.ycombinator.com/item?id=50971948 Points: 2 # Comments: 1
+Article URL: https://isellsoap.net/articles/after-opening-up/ Comments URL: https://news.ycombinator.com/item?id=50975364 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs)
+📖 [Read original article](https://isellsoap.net/articles/after-opening-up/)
 
 ---
 
-## 10. China leaps ahead with AI-powered sewage treatment
+## 10. AI 10x acceleration in 2027. Why all that hype?
 
-**Author:** selami1983  
-**Published:** 12/20/2026, 12:20:09 AM  
+**Author:** s_u_d_o  
+**Published:** 12/20/2026, 10:26:03 AM  
 **Categories:** -  
 
-Article URL: https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471 Comments URL: https://news.ycombinator.com/item?id=50971932 Points: 3 # Comments: 2
+Why is this article so suddenly everywhere now? AI influencers posting it continuously. I don’t see the full picture Comments URL: https://news.ycombinator.com/item?id=50975324 Points: 1 # Comments: 2
 
-📖 [Read original article](https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471)
+📖 [Read original article](https://news.ycombinator.com/item?id=50975324)
 
 ---
 
-## 11. Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk
+## 11. LivenDB: The database for data in motion – built for people and AI agents
 
-**Author:** gnabgib  
-**Published:** 12/20/2026, 12:08:53 AM  
+**Author:** geeklekan  
+**Published:** 12/20/2026, 10:01:14 AM  
 **Categories:** -  
 
-Article URL: https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk Comments URL: https://news.ycombinator.com/item?id=50971844 Points: 5 # Comments: 0
+Stream, process and store data in one engine, as a server or embedded in your app. Query historical records or subscribe to live events with the same pipeline.Website: https://livendb.com Github: https://github.com/livendb/liven Demo: https://www.youtube.com/watch?v=g1Z-qc_lWrg Comments URL: https:/...
 
-📖 [Read original article](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk)
+📖 [Read original article](https://news.ycombinator.com/item?id=50975186)
 
 ---
 
-## 12. A New Kind of Weapon: Why Frontier AI Labs Are Locking Down Research
+## 12. UpDive – Open-source Skydive-like AI desktop MCP plugin for Antigravity IDE
 
-**Author:** vzhirnov  
-**Published:** 12/20/2026, 12:01:31 AM  
+**Author:** carminecat  
+**Published:** 12/20/2026, 9:39:21 AM  
 **Categories:** -  
 
-Article URL: https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities Comments URL: https://news.ycombinator.com/item?id=50971775 Points: 2 # Comments: 0
+Article URL: https://github.com/DrCarmine/UpDive Comments URL: https://news.ycombinator.com/item?id=50975082 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities)
+📖 [Read original article](https://github.com/DrCarmine/UpDive)
 
 ---
 
-## 13. Ask HN: If AI alignment is solved, how does it prevent anyone from tampering it
+## 13. Second Google engineer resigns publicly amid AI concerns
 
-**Author:** FusionX  
-**Published:** 12/20/2026, 12:00:38 AM  
+**Author:** _____k  
+**Published:** 12/20/2026, 8:47:00 AM  
 **Categories:** -  
 
-I was thinking about all the focus on AI alignment, but even if we were to solve alignment perfectly, how does that stop a nation state (with access to model weights through however means) from patching the model weights to unalign it.I've been thinking that we've been thinking of misalignment as an...
+Article URL: https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1 Comments URL: https://news.ycombinator.com/item?id=50974762 Points: 4 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50971763)
+📖 [Read original article](https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1)
+
+---
+
+## 14. Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)
+
+**Author:** buibuibui2  
+**Published:** 12/20/2026, 8:43:45 AM  
+**Categories:** -  
+
+Article URL: https://aimiracle.lushha21.workers.dev Comments URL: https://news.ycombinator.com/item?id=50974743 Points: 1 # Comments: 0
+
+📖 [Read original article](https://aimiracle.lushha21.workers.dev)
+
+---
+
+## 15. 2026 LLVM Dev Meeting: Thr Future of Compilers in the Age of AI
+
+**Author:** pjmlp  
+**Published:** 12/20/2026, 8:29:19 AM  
+**Categories:** -  
+
+Article URL: https://www.youtube.com/watch?v=HEcgfYmVHBw Comments URL: https://news.ycombinator.com/item?id=50974674 Points: 1 # Comments: 0
+
+📖 [Read original article](https://www.youtube.com/watch?v=HEcgfYmVHBw)
+
+---
+
+## 16. The state of mathematics and AI [video]
+
+**Author:** yearoftherabbit  
+**Published:** 12/20/2026, 8:28:24 AM  
+**Categories:** -  
+
+Article URL: https://www.youtube.com/watch?v=mM-j6xI2rsk Comments URL: https://news.ycombinator.com/item?id=50974666 Points: 2 # Comments: 0
+
+📖 [Read original article](https://www.youtube.com/watch?v=mM-j6xI2rsk)
+
+---
+
+## 17. The SAIN Plan: Stop AI Now
+
+**Author:** T-A  
+**Published:** 12/20/2026, 8:19:23 AM  
+**Categories:** -  
+
+Article URL: https://sain-plan.ai/ Comments URL: https://news.ycombinator.com/item?id=50974611 Points: 3 # Comments: 2
+
+📖 [Read original article](https://sain-plan.ai/)
+
+---
+
+## 18. Now thadevelopers use AI to automatically identify issues in user interactions?
+
+**Author:** yeungjipei  
+**Published:** 12/20/2026, 8:17:58 AM  
+**Categories:** -  
+
+Article URL: https://cloud.tencent.com/developer/article/2816195 Comments URL: https://news.ycombinator.com/item?id=50974606 Points: 2 # Comments: 0
+
+📖 [Read original article](https://cloud.tencent.com/developer/article/2816195)
+
+---
+
+## 19. Can Archives Remain Open in the Age of AI?
+
+**Author:** iamank  
+**Published:** 12/20/2026, 7:51:46 AM  
+**Categories:** -  
+
+Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 9 # Comments: 0
+
+📖 [Read original article](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/)
+
+---
+
+## 20. SiteShield: Free 19-point website security and AI visibility scanner
+
+**Author:** siteshieldcheck  
+**Published:** 12/20/2026, 6:59:10 AM  
+**Categories:** -  
+
+Article URL: https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T Comments URL: https://news.ycombinator.com/item?id=50974161 Points: 1 # Comments: 0
+
+📖 [Read original article](https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T)
 
 ---
