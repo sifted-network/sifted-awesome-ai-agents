@@ -65,6 +65,7 @@ Top 10 of [Top 100 AI Agents](top100/AI%20Agents.md)
 | 8 | [langflow](https://github.com/langflow-ai/langflow) | 157,391 | 10,525 | Python | 232 | Langflow is a powerful tool for building and deploying AI-powered agents and workflows. | 2026-12-20 |
 | 9 | [langchain](https://github.com/langchain-ai/langchain) | 150,970 | 25,342 | Python | 707 | The agent engineering platform. | 2026-12-20 |
 | 10 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 148,596 | 21,936 | Python | 4 | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | 2026-12-18 |
+| - | [ReMynd](https://remyndai.com) | - | - | - | - | Local photographic memory for your Mac and your AI agents. | - |
 
 ### Agent Framework
 
