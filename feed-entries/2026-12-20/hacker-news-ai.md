@@ -11,242 +11,242 @@ count: 20
 
 ---
 
-## 1. Well-Organized AI Plot – Anthropic
+## 1. His exam results sparked suspicions of AI cheating then was found dead
 
-**Author:** dumindunuwan  
-**Published:** 12/20/2026, 11:39:36 AM  
+**Author:** password54321  
+**Published:** 12/20/2026, 4:43:27 PM  
 **Categories:** -  
 
-Am I the only one who thinks Anthropic is making a dangerous move to worsen the situation and force the government to acquire it to clean up the mess? Well-organized AI Plot! Comments URL: https://news.ycombinator.com/item?id=50975815 Points: 1 # Comments: 0
+Article URL: https://www.bbc.com/news/articles/cwgklldrp8lko Comments URL: https://news.ycombinator.com/item?id=50978652 Points: 1 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50975815)
+📖 [Read original article](https://www.bbc.com/news/articles/cwgklldrp8lko)
 
 ---
 
-## 2. GOODY-2 The world's most responsible AI model
+## 2. Why Is It So Hard to Build a Company in the Era of AI? • Tomasz Tunguz
 
-**Author:** Bluestein  
-**Published:** 12/20/2026, 11:30:42 AM  
+**Author:** kiyanwang  
+**Published:** 12/20/2026, 4:33:56 PM  
 **Categories:** -  
 
-Article URL: https://www.goody2.ai/ Comments URL: https://news.ycombinator.com/item?id=50975742 Points: 1 # Comments: 1
+Article URL: https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50978569 Points: 1 # Comments: 1
 
-📖 [Read original article](https://www.goody2.ai/)
+📖 [Read original article](https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai/)
 
 ---
 
-## 3. Ask HN: Is x.com currently a bubble of AI hype?
+## 3. AI Is Making Risk Tolerance a Core Leadership Skill
 
-**Author:** Gooblebrai  
-**Published:** 12/20/2026, 11:19:03 AM  
+**Author:** kiyanwang  
+**Published:** 12/20/2026, 4:32:24 PM  
 **Categories:** -  
 
-Comments URL: https://news.ycombinator.com/item?id=50975670 Points: 2 # Comments: 1
+Article URL: https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill Comments URL: https://news.ycombinator.com/item?id=50978551 Points: 3 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50975670)
+📖 [Read original article](https://hbr.org/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill)
 
 ---
 
-## 4. PromptLayer AI provider API keys exposed and abused
+## 4. We checked the token-savings claims in 52 submissions to an AI cost list
 
-**Author:** jhogervorst  
-**Published:** 12/20/2026, 11:11:20 AM  
+**Author:** kotrys_bartas  
+**Published:** 12/20/2026, 4:21:13 PM  
 **Categories:** -  
 
-Yesterday I received an email from OpenAI that they had noticed suspicious activity on one of my API keys. This turned out to be a key that I used with PromptLayer in the past.A couple of hours later I received an email from PromptLayer about an incident. I'm sharing it below, as it seems that they ...
+Article URL: https://github.com/QuesmaOrg/awesome-ai-tokenomics Comments URL: https://news.ycombinator.com/item?id=50978443 Points: 1 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50975620)
+📖 [Read original article](https://github.com/QuesmaOrg/awesome-ai-tokenomics)
 
 ---
 
-## 5. Doctors Fear AI Could Hurt Patients, but They're Still Training It
+## 5. Thanks, Anthropic (On concentration of power by AI companies)
 
-**Author:** DeepLogin  
-**Published:** 12/20/2026, 11:06:24 AM  
+**Author:** mseri  
+**Published:** 12/20/2026, 4:07:09 PM  
 **Categories:** -  
 
-Article URL: https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients/ Comments URL: https://news.ycombinator.com/item?id=50975589 Points: 3 # Comments: 0
+Article URL: https://timkellogg1.substack.com/p/thanks-anthropic Comments URL: https://news.ycombinator.com/item?id=50978312 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients/)
+📖 [Read original article](https://timkellogg1.substack.com/p/thanks-anthropic)
 
 ---
 
-## 6. A clinical psychiatrist's take on AI 'brain fry'
+## 6. Ask HN: How should AI be developed?
 
-**Author:** 50kIters  
-**Published:** 12/20/2026, 10:53:56 AM  
+**Author:** armanckeser  
+**Published:** 12/20/2026, 3:55:50 PM  
 **Categories:** -  
 
-Article URL: https://www.unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry/ Comments URL: https://news.ycombinator.com/item?id=50975511 Points: 3 # Comments: 2
+Since Anthropic's recent announcement, there has been so much protest and noise against their decisions yet I have not really seen anyone actually arguing _for_ a method of developing AI responsibly. Some people are completely against AI, some people are against Anthropic (but not OpenAI?), some aga...
 
-📖 [Read original article](https://www.unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry/)
+📖 [Read original article](https://news.ycombinator.com/item?id=50978187)
 
 ---
 
-## 7. Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough
+## 7. Bob - 3D modeling, lighting and rendering engine for AI agents. One 1.11 MB file
+
+**Author:** frozenseven  
+**Published:** 12/20/2026, 3:48:08 PM  
+**Categories:** -  
+
+Article URL: https://github.com/Bndrwe/bob Comments URL: https://news.ycombinator.com/item?id=50978105 Points: 1 # Comments: 0
+
+📖 [Read original article](https://github.com/Bndrwe/bob)
+
+---
+
+## 8. Karkhana – AI agents that state their code's promises, checked by a gate
+
+**Author:** cbeeswax  
+**Published:** 12/20/2026, 3:40:06 PM  
+**Categories:** -  
+
+Article URL: https://github.com/cbeeswax/karkhana Comments URL: https://news.ycombinator.com/item?id=50978031 Points: 1 # Comments: 0
+
+📖 [Read original article](https://github.com/cbeeswax/karkhana)
+
+---
+
+## 9. Singularity Index: What changes as AI advances?
+
+**Author:** meetpateltech  
+**Published:** 12/20/2026, 3:23:11 PM  
+**Categories:** -  
+
+Article URL: https://singularity-index.org/ Comments URL: https://news.ycombinator.com/item?id=50977824 Points: 1 # Comments: 0
+
+📖 [Read original article](https://singularity-index.org/)
+
+---
+
+## 10. AI cyberattacks will be good for software engineers
 
 **Author:** Brajeshwar  
-**Published:** 12/20/2026, 10:34:49 AM  
+**Published:** 12/20/2026, 3:17:28 PM  
 **Categories:** -  
 
-Article URL: https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca Comments URL: https://news.ycombinator.com/item?id=50975384 Points: 3 # Comments: 1
+Article URL: https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/ Comments URL: https://news.ycombinator.com/item?id=50977765 Points: 2 # Comments: 0
 
-📖 [Read original article](https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca)
+📖 [Read original article](https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/)
 
 ---
 
-## 8. Rushing Toward the AI Wave
+## 11. The Age of Heroes – When Mathematics Was Human(AI Generate Video)
 
-**Author:** geniium  
-**Published:** 12/20/2026, 10:34:16 AM  
+**Author:** num42  
+**Published:** 12/20/2026, 3:15:23 PM  
 **Categories:** -  
 
-Article URL: https://www.dewolff.co/journal/rushing-toward-the-ai-wave-2026-12-19-005b6f Comments URL: https://news.ycombinator.com/item?id=50975381 Points: 1 # Comments: 0
+Article URL: https://www.youtube.com/watch?v=kF_80kwXDJU Comments URL: https://news.ycombinator.com/item?id=50977742 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.dewolff.co/journal/rushing-toward-the-ai-wave-2026-12-19-005b6f)
+📖 [Read original article](https://www.youtube.com/watch?v=kF_80kwXDJU)
 
 ---
 
-## 9. After opening up (follow up on \"how and why AI affected my mental health\")
+## 12. Agent-guard – offline zero-dep CLI to audit and fix AI agent secret leaks
 
-**Author:** agateau  
-**Published:** 12/20/2026, 10:32:08 AM  
+**Author:** LostBee  
+**Published:** 12/20/2026, 2:54:32 PM  
 **Categories:** -  
 
-Article URL: https://isellsoap.net/articles/after-opening-up/ Comments URL: https://news.ycombinator.com/item?id=50975364 Points: 2 # Comments: 0
+Article URL: https://github.com/LostBee/agent-guard Comments URL: https://news.ycombinator.com/item?id=50977509 Points: 1 # Comments: 0
 
-📖 [Read original article](https://isellsoap.net/articles/after-opening-up/)
+📖 [Read original article](https://github.com/LostBee/agent-guard)
 
 ---
 
-## 10. AI 10x acceleration in 2027. Why all that hype?
+## 13. Why I'm worried about AI safety
 
-**Author:** s_u_d_o  
-**Published:** 12/20/2026, 10:26:03 AM  
+**Author:** Kaedon  
+**Published:** 12/20/2026, 2:48:58 PM  
 **Categories:** -  
 
-Why is this article so suddenly everywhere now? AI influencers posting it continuously. I don’t see the full picture Comments URL: https://news.ycombinator.com/item?id=50975324 Points: 1 # Comments: 2
+Article URL: https://kevinlondon.com/2026/12/18/why-im-worried-about-ai-safety/ Comments URL: https://news.ycombinator.com/item?id=50977446 Points: 2 # Comments: 2
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50975324)
+📖 [Read original article](https://kevinlondon.com/2026/12/18/why-im-worried-about-ai-safety/)
 
 ---
 
-## 11. LivenDB: The database for data in motion – built for people and AI agents
+## 14. Alvion AI – brief-to-result AI workspace (no prompt writing)
 
-**Author:** geeklekan  
-**Published:** 12/20/2026, 10:01:14 AM  
+**Author:** Ekosch  
+**Published:** 12/20/2026, 2:47:43 PM  
 **Categories:** -  
 
-Stream, process and store data in one engine, as a server or embedded in your app. Query historical records or subscribe to live events with the same pipeline.Website: https://livendb.com Github: https://github.com/livendb/liven Demo: https://www.youtube.com/watch?v=g1Z-qc_lWrg Comments URL: https:/...
+Article URL: https://alvionai.app/ Comments URL: https://news.ycombinator.com/item?id=50977428 Points: 1 # Comments: 0
 
-📖 [Read original article](https://news.ycombinator.com/item?id=50975186)
+📖 [Read original article](https://alvionai.app/)
 
 ---
 
-## 12. UpDive – Open-source Skydive-like AI desktop MCP plugin for Antigravity IDE
+## 15. Would you contribute to a project that is being written with AI?
 
-**Author:** carminecat  
-**Published:** 12/20/2026, 9:39:21 AM  
+**Author:** Perepiska  
+**Published:** 12/20/2026, 2:26:04 PM  
 **Categories:** -  
 
-Article URL: https://github.com/DrCarmine/UpDive Comments URL: https://news.ycombinator.com/item?id=50975082 Points: 1 # Comments: 0
+Consider this: you’ve invested time in understanding the source code and the specific problem, and while your code has been accepted, it could be deleted at any moment — simply because maintainer asked the AI to add some other feature. Comments URL: https://news.ycombinator.com/item?id=50977261 Poin...
 
-📖 [Read original article](https://github.com/DrCarmine/UpDive)
+📖 [Read original article](https://news.ycombinator.com/item?id=50977261)
 
 ---
 
-## 13. Second Google engineer resigns publicly amid AI concerns
+## 16. Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk
 
-**Author:** _____k  
-**Published:** 12/20/2026, 8:47:00 AM  
+**Author:** geox  
+**Published:** 12/20/2026, 2:25:59 PM  
 **Categories:** -  
 
-Article URL: https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1 Comments URL: https://news.ycombinator.com/item?id=50974762 Points: 4 # Comments: 0
+Article URL: https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk Comments URL: https://news.ycombinator.com/item?id=50977259 Points: 1 # Comments: 0
 
-📖 [Read original article](https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1)
+📖 [Read original article](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk)
 
 ---
 
-## 14. Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)
+## 17. I Let AI Agents Manage My Portfolio
 
-**Author:** buibuibui2  
-**Published:** 12/20/2026, 8:43:45 AM  
+**Author:** berkeleyjunk  
+**Published:** 12/20/2026, 2:19:47 PM  
 **Categories:** -  
 
-Article URL: https://aimiracle.lushha21.workers.dev Comments URL: https://news.ycombinator.com/item?id=50974743 Points: 1 # Comments: 0
+Article URL: https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd Comments URL: https://news.ycombinator.com/item?id=50977204 Points: 2 # Comments: 0
 
-📖 [Read original article](https://aimiracle.lushha21.workers.dev)
+📖 [Read original article](https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd)
 
 ---
 
-## 15. 2026 LLVM Dev Meeting: Thr Future of Compilers in the Age of AI
+## 18. Future of AI
 
-**Author:** pjmlp  
-**Published:** 12/20/2026, 8:29:19 AM  
+**Author:** Mahdiii  
+**Published:** 12/20/2026, 2:12:38 PM  
 **Categories:** -  
 
-Article URL: https://www.youtube.com/watch?v=HEcgfYmVHBw Comments URL: https://news.ycombinator.com/item?id=50974674 Points: 1 # Comments: 0
+Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.co...
 
-📖 [Read original article](https://www.youtube.com/watch?v=HEcgfYmVHBw)
+📖 [Read original article](https://news.ycombinator.com/item?id=50977135)
 
 ---
 
-## 16. The state of mathematics and AI [video]
+## 19. Anthropic's guardrails against open science will rapidly increase AI risk
 
-**Author:** yearoftherabbit  
-**Published:** 12/20/2026, 8:28:24 AM  
+**Author:** 7777777phil  
+**Published:** 12/20/2026, 2:08:28 PM  
 **Categories:** -  
 
-Article URL: https://www.youtube.com/watch?v=mM-j6xI2rsk Comments URL: https://news.ycombinator.com/item?id=50974666 Points: 2 # Comments: 0
+Article URL: https://www.interconnects.ai/p/anthropics-guardrails-against-open Comments URL: https://news.ycombinator.com/item?id=50977096 Points: 1 # Comments: 0
 
-📖 [Read original article](https://www.youtube.com/watch?v=mM-j6xI2rsk)
+📖 [Read original article](https://www.interconnects.ai/p/anthropics-guardrails-against-open)
 
 ---
 
-## 17. The SAIN Plan: Stop AI Now
+## 20. Nintendo patent filing details AI for shrinking game files without quality loss
 
-**Author:** T-A  
-**Published:** 12/20/2026, 8:19:23 AM  
+**Author:** croes  
+**Published:** 12/20/2026, 2:08:01 PM  
 **Categories:** -  
 
-Article URL: https://sain-plan.ai/ Comments URL: https://news.ycombinator.com/item?id=50974611 Points: 3 # Comments: 2
+Article URL: https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times Comments URL: https://news.ycombinator.com/item?id=50977094 Points: 2 # Comments: 0
 
-📖 [Read original article](https://sain-plan.ai/)
-
----
-
-## 18. Now thadevelopers use AI to automatically identify issues in user interactions?
-
-**Author:** yeungjipei  
-**Published:** 12/20/2026, 8:17:58 AM  
-**Categories:** -  
-
-Article URL: https://cloud.tencent.com/developer/article/2816195 Comments URL: https://news.ycombinator.com/item?id=50974606 Points: 2 # Comments: 0
-
-📖 [Read original article](https://cloud.tencent.com/developer/article/2816195)
-
----
-
-## 19. Can Archives Remain Open in the Age of AI?
-
-**Author:** iamank  
-**Published:** 12/20/2026, 7:51:46 AM  
-**Categories:** -  
-
-Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 9 # Comments: 0
-
-📖 [Read original article](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/)
-
----
-
-## 20. SiteShield: Free 19-point website security and AI visibility scanner
-
-**Author:** siteshieldcheck  
-**Published:** 12/20/2026, 6:59:10 AM  
-**Categories:** -  
-
-Article URL: https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T Comments URL: https://news.ycombinator.com/item?id=50974161 Points: 1 # Comments: 0
-
-📖 [Read original article](https://siteshield-check.app.workbuddy.host/?sharecode=S4MI6KGS7T)
+📖 [Read original article](https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times)
 
 ---
