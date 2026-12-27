@@ -448,6 +448,7 @@ Top 10 of [Top 100 Semantic Search](top100/Semantic%20Search.md)
 | 8 | [sentrysearch](https://github.com/ssrajadh/sentrysearch) | 4,620 | 444 | Python | 2 | Semantic search over videos using Gemini Embedding 2 or Qwen3-VL. | 2026-11-22 |
 | 9 | [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) | 4,070 | 215 | TypeScript | 0 | AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking | 2026-12-19 |
 | 10 | [SocratiCode](https://github.com/giancarloerra/SocratiCode) | 3,402 | 428 | TypeScript | 1 | Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot dependency graphs, symbol-level impact analysis & call-fl... | 2026-12-12 |
+| [IPtorch](https://iptorch.com) | Pay-per-run US and EP mechanical patent prior-art search and claim charts | | | | | | |
 
 ### Knowledge Graph
 
